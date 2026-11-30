@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:09:30+00:00",
+ "updated": "2026-11-30T21:23:05+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -855,6 +855,12 @@
    "id": "UCPGrgwfbkjTIgPoOh2q1BAg",
    "videos": [
     {
+     "id": "JlF6prIdOXU",
+     "title": "What 3,000 hours of AI coding looks like",
+     "dur": 4154,
+     "date": "2026-11-30T20:29:36+00:00"
+    },
+    {
      "id": "6kadyV1GkcE",
      "title": "Hermes Agent, but 100% uncensored… it’s insane",
      "dur": 2149,
@@ -883,12 +889,6 @@
      "title": "My $1,000 Fable 5.2 Workflow (just copy me)",
      "dur": 1841,
      "date": "2026-11-12T23:10:04+00:00"
-    },
-    {
-     "id": "45-qbcAeUbM",
-     "title": "More skills = worse agents (do this instead)",
-     "dur": 2545,
-     "date": "2026-11-09T20:43:12+00:00"
     }
    ]
   },
@@ -1191,6 +1191,12 @@
    "id": "UCVVX-7tHff75fRAEEEnZiAQ",
    "videos": [
     {
+     "id": "PXFkyJP2xCc",
+     "title": "7 Viral Repos That Turn Claude Into A Trading GOD (full guide)",
+     "dur": 1208,
+     "date": "2026-11-30T15:36:11+00:00"
+    },
+    {
      "id": "qklXQosyZKI",
      "title": "I Did It! I Finally Found The #1 AI Trading Bot (we’re early)",
      "dur": 1228,
@@ -1219,12 +1225,6 @@
      "title": "I Tested The Viral Claude Day Trader Repo (11 Free Skills)",
      "dur": 819,
      "date": "2026-11-12T16:43:55+00:00"
-    },
-    {
-     "id": "yuckuVqd01k",
-     "title": "8 free AI trading repos that make f*ck you money",
-     "dur": 861,
-     "date": "2026-11-01T15:36:07+00:00"
     }
    ]
   },
@@ -1569,6 +1569,12 @@
    "id": "UCZp2KqGRkO1goEAaxX5Huyg",
    "videos": [
     {
+     "id": "Wiet0gRedZw",
+     "title": "A 40/50 anni non è TARDI per investire: evita 3 errori",
+     "dur": 888,
+     "date": "2026-11-30T11:00:53+00:00"
+    },
+    {
      "id": "U6R0PXaN14Q",
      "title": "L'Oro Crolla e non Protegge: le Banche Centrali comprano ma non copiarle",
      "dur": 782,
@@ -1597,12 +1603,6 @@
      "title": "Quanti soldi tenere sul conto: non sono euro, sono mesi (li calcoli così)",
      "dur": 853,
      "date": "2026-11-11T11:00:58+00:00"
-    },
-    {
-     "id": "r_etFX9TKcc",
-     "title": "Taglio IRPEF 2027: sotto i 50.000 € non ti arriva niente",
-     "dur": 842,
-     "date": "2026-11-09T11:00:49+00:00"
     }
    ]
   },
@@ -1695,6 +1695,12 @@
    "id": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "videos": [
     {
+     "id": "MVUWsJIktdA",
+     "title": "Open Source + AI is Creating Millionaires",
+     "dur": 2259,
+     "date": "2026-11-30T18:05:33+00:00"
+    },
+    {
      "id": "TXzJ4pGW59o",
      "title": "Robots are the new apps (and you’re early)",
      "dur": 2947,
@@ -1723,12 +1729,6 @@
      "title": "Claude Fable 5.2: How I’d Make Money With It",
      "dur": 1176,
      "date": "2026-11-10T16:50:27+00:00"
-    },
-    {
-     "id": "uJuxenfe-NU",
-     "title": "AI Agents are too good at marketing now",
-     "dur": 3120,
-     "date": "2026-11-09T18:15:17+00:00"
     }
    ]
   },
@@ -1736,6 +1736,12 @@
    "name": "Mauro Caimi - Trading On",
    "id": "UCkkP8HpQG0LuMzGUMJzLEMw",
    "videos": [
+    {
+     "id": "U1VB7yXTV2c",
+     "title": "Bitcoin a 45.000$: è davvero possibile?",
+     "dur": 1085,
+     "date": "2026-11-30T17:19:27+00:00"
+    },
     {
      "id": "X44DZbXAZv4",
      "title": "Bitcoin, attenzione: la figura che inganna i trader",
@@ -1765,12 +1771,6 @@
      "title": "Strategia Bitcoin creata dall'AI: i 3 difetti nascosti",
      "dur": 770,
      "date": "2026-11-18T17:40:36+00:00"
-    },
-    {
-     "id": "1slE4hcr87A",
-     "title": "Bitcoin, Fear & Greed a 13: siamo vicini al fondo?",
-     "dur": 1235,
-     "date": "2026-11-16T17:15:05+00:00"
     }
    ]
   },
@@ -1779,8 +1779,14 @@
    "id": "UC8oBIE88TrCD1b-gnVqXzgw",
    "videos": [
     {
+     "id": "MpREmD9NIH8",
+     "title": "Come Usare Claude Così Bene che Sembra di BARARE (Senza Programmare)",
+     "dur": 1080,
+     "date": "2026-11-30T16:30:15+00:00"
+    },
+    {
      "id": "Oh150KLDpbI",
-     "title": "Come Creare il Tuo Primo AGENTE AI in 20 Minuti (Per Principianti)",
+     "title": "Claude Code: Il Tuo Primo Agente AI che Lavora Mentre DORMI (Senza Codice)",
      "dur": 968,
      "date": "2026-11-29T16:30:18+00:00"
     },
@@ -1807,12 +1813,6 @@
      "title": "20 Superpoteri di Gemini che il 99% NON conosce (quasi tutti GRATIS)",
      "dur": 1309,
      "date": "2026-11-19T16:30:39+00:00"
-    },
-    {
-     "id": "dMUCopkgDgw",
-     "title": "Ho Provato 12 Tool AI GRATIS Nuovi (Distruggono Quelli a Pagamento)",
-     "dur": 1130,
-     "date": "2026-11-16T16:30:36+00:00"
     }
    ]
   },
@@ -1863,6 +1863,12 @@
    "id": "UCngfIs8G9JHVTeyXPEyb_tQ",
    "videos": [
     {
+     "id": "oJMk7Ouadco",
+     "title": "Come costruire un Portafoglio con l’AI di Quantaste: 3 esempi pratici",
+     "dur": 5261,
+     "date": "2026-11-30T15:00:34+00:00"
+    },
+    {
      "id": "3uMZnP_HhHc",
      "title": "Dopo il CROLLO: quali Opportunità con l'AI di Quantaste",
      "dur": 3698,
@@ -1891,12 +1897,6 @@
      "title": "NVDA e Anthropic faranno ripartire il Mercato: 5 numeri da guardare prima di comprare",
      "dur": 1872,
      "date": "2026-11-18T13:45:03+00:00"
-    },
-    {
-     "id": "JbWL1Lvcy8s",
-     "title": "Perché le azioni scendono anche con utili in crescita",
-     "dur": 1743,
-     "date": "2026-11-09T13:30:59+00:00"
     }
    ]
   },
@@ -1904,6 +1904,12 @@
    "name": "AfterSide Crypto",
    "id": "UCyeE5RmrX5foJY_wGX-YPqA",
    "videos": [
+    {
+     "id": "qBa6aYsOTu0",
+     "title": "🚨 BREAKING: OGGI ANTHROPIC POTREBBE ANNUCIARE LA FINE DELLA CRITTOGRAFIA? Bitcoin: cosa succede",
+     "dur": 591,
+     "date": "2026-11-30T16:18:47+00:00"
+    },
     {
      "id": "PeAJxo-KegI",
      "title": "🔥 BITCOIN / ALTCOINS.. E' ARRIVATO IL MOMENTO CHE ASPETTAVI",
@@ -1933,12 +1939,6 @@
      "title": "🚨 PAURA? Loro stanno COMPRANDO SENZA SOSTA... BITCOIN / ALTCOINS DIVORATI",
      "dur": 670,
      "date": "2026-11-20T14:57:53+00:00"
-    },
-    {
-     "id": "gchTU8oTnWg",
-     "title": "🚨 ASSURDO: E' UNA SIMULAZIONE ... Bitcoin / Altcoins: COSA SUCCEDERA'",
-     "dur": 736,
-     "date": "2026-11-18T16:33:54+00:00"
     }
    ]
   },
@@ -1946,6 +1946,12 @@
    "name": "Barbascura eXtra",
    "id": "UCHi6Q3Z-5oJUC691WLlSntA",
    "videos": [
+    {
+     "id": "b6gWqH1Pcho",
+     "title": "L'arte di simulare un universo",
+     "dur": 1923,
+     "date": "2026-11-30T13:00:06+00:00"
+    },
     {
      "id": "-gT6AMgCgsc",
      "title": "Sono carini finché non hanno fame",
@@ -1975,12 +1981,6 @@
      "title": "Volevano parlare con gli alieni usando i delfini (FINÌ MALISSIMO)",
      "dur": 2204,
      "date": "2026-10-26T13:00:09+00:00"
-    },
-    {
-     "id": "uzRoykpgkr4",
-     "title": "Il mostro che credevamo una leggenda",
-     "dur": 1741,
-     "date": "2026-10-19T12:00:24+00:00"
     }
    ]
   },
@@ -2031,6 +2031,12 @@
    "id": "UCY3TW6Oj67m6su5oiE80LwA",
    "videos": [
     {
+     "id": "4tOzBOU7PUA",
+     "title": "Bitcoin Death Cross ☠️ Ecco cosa è successo le altre volte... CryptoMonday NEWS w48/'26",
+     "dur": 1898,
+     "date": "2026-11-30T11:58:08+00:00"
+    },
+    {
      "id": "RETYpk434qQ",
      "title": "Mi arrendo al Ciclo di 4 Anni",
      "dur": 993,
@@ -2059,12 +2065,6 @@
      "title": "BITCOIN cosa succede? 📉🥵 CryptoMonday NEWS w46/'26",
      "dur": 1665,
      "date": "2026-11-16T11:31:28+00:00"
-    },
-    {
-     "id": "lfSYlLlr7E4",
-     "title": "\"Fix the Money. Fix the World.\"",
-     "dur": 1294,
-     "date": "2026-11-13T12:00:05+00:00"
     }
    ]
   },
@@ -2072,6 +2072,12 @@
    "name": "Simone Rizzo",
    "id": "UCbMlkb79E12CwveGAtdFj-A",
    "videos": [
+    {
+     "id": "s81eZS8X05s",
+     "title": "Inferenze engine é il programma che ti permette di far girare i modelli AI nel tuo pc!",
+     "dur": 0,
+     "date": "2026-11-30T15:47:43+00:00"
+    },
     {
      "id": "_sgPpClVXyk",
      "title": "Dopo Riemann la matematica è finita? l'ho chiesto al matematico più forte che conosco",
@@ -2101,12 +2107,6 @@
      "title": "Gemini 4 Hydrogen è davvero così potente? (testato personalmente)",
      "dur": 1180,
      "date": "2026-11-14T16:27:39+00:00"
-    },
-    {
-     "id": "9kJo38GyZOM",
-     "title": "Il MIGLIOR OCR AI in Locale? Ne ho Testati 3!",
-     "dur": 1061,
-     "date": "2026-11-13T15:19:35+00:00"
     }
    ]
   },
