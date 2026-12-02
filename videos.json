@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:59:42+00:00",
+ "updated": "2026-12-02T13:51:57+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -813,6 +813,12 @@
    "id": "UCNg4RDHGls-HpbV10kWPlsw",
    "videos": [
     {
+     "id": "a4j1dP8ffTg",
+     "title": "Warren Buffett: Un Miliardario Diverso Dagli Altri",
+     "dur": 510,
+     "date": "2026-12-02T12:38:20+00:00"
+    },
+    {
      "id": "xqEtgIJUKt0",
      "title": "Come Farti Conoscere Online Partendo Da Zero",
      "dur": 3195,
@@ -841,12 +847,6 @@
      "title": "Ma Che Caxxo Sta Succedendo?!",
      "dur": 732,
      "date": "2026-11-20T17:09:58+00:00"
-    },
-    {
-     "id": "jrFxEMO3xfk",
-     "title": "Vietare i Social Ai Minori? Ne Parlo Con L’AI",
-     "dur": 780,
-     "date": "2026-11-18T18:36:04+00:00"
     }
    ]
   },
@@ -897,8 +897,14 @@
    "id": "UCrebGs3b-Z7JLKQM2YOpUKA",
    "videos": [
     {
+     "id": "2k-9UWr3TGU",
+     "title": "Siamo di fronte a un nuovo Blockbuster VS Netflix (ma con IA)",
+     "dur": 788,
+     "date": "2026-12-02T07:00:37+00:00"
+    },
+    {
      "id": "yrkRjEHhzUc",
-     "title": "Risparmia un botto di token con Code Mode",
+     "title": "Code Mode è la novità che stavamo aspettando (per risparmiare token)",
      "dur": 631,
      "date": "2026-11-30T07:00:08+00:00"
     },
@@ -925,12 +931,6 @@
      "title": "AI senza abbonamento (e locale) su un vecchio Mac Mini",
      "dur": 743,
      "date": "2026-11-25T07:00:19+00:00"
-    },
-    {
-     "id": "Czvfis5n-3Q",
-     "title": "Possiamo fidarci di un'AI che non capiamo appieno?",
-     "dur": 892,
-     "date": "2026-11-24T07:00:02+00:00"
     }
    ]
   },
@@ -1023,6 +1023,12 @@
    "id": "UCIb34uXDsfTq4PJKW0eztkA",
    "videos": [
     {
+     "id": "ZeIweVtBVYk",
+     "title": "The Bond Market Is Breaking US Stocks and Crushing US House Prices",
+     "dur": 1145,
+     "date": "2026-12-02T04:11:26+00:00"
+    },
+    {
      "id": "AFy_nbUNhWM",
      "title": "Nasdaq & S&P 500 Worst November Since 2008: Dec 9 Trap",
      "dur": 1176,
@@ -1051,12 +1057,6 @@
      "title": "This Market Collapse Is Setting Up The Biggest “Double Bubble” Ever",
      "dur": 1404,
      "date": "2026-11-25T04:42:32+00:00"
-    },
-    {
-     "id": "UjQxU676XEo",
-     "title": "Shocking Market Collapse, Bitcoin Crash and Outlook for 2027 w @benjaminjcowen in Miami",
-     "dur": 1215,
-     "date": "2026-11-24T03:19:11+00:00"
     }
    ]
   },
@@ -1192,7 +1192,7 @@
    "videos": [
     {
      "id": "PXFkyJP2xCc",
-     "title": "7 Viral Repos That Turn Claude Into A Trading GOD (full guide)",
+     "title": "7 Viral Claude Trading Repos I Can’t Live Without (full guide)",
      "dur": 1208,
      "date": "2026-11-30T15:36:11+00:00"
     },
@@ -1233,6 +1233,12 @@
    "id": "UCEL7E93I1iBhjIoqRpGqUng",
    "videos": [
     {
+     "id": "tAW1j5fjy4M",
+     "title": "How to Hunt Trapped Long Traders Using AI",
+     "dur": 391,
+     "date": "2026-12-01T22:01:13+00:00"
+    },
+    {
      "id": "guBINvvwhbY",
      "title": "What AI Trading Will Look Like In 2027 [Future Is Now]",
      "dur": 447,
@@ -1261,12 +1267,6 @@
      "title": "The Bull Trap Nobody Sees Coming (BTC & SOL)",
      "dur": 468,
      "date": "2026-11-06T21:58:24+00:00"
-    },
-    {
-     "id": "YJZ6zlbhR30",
-     "title": "I Turned Grok Bot Into My Full Time Financial Analyst",
-     "dur": 626,
-     "date": "2026-11-04T22:39:10+00:00"
     }
    ]
   },
@@ -1274,6 +1274,12 @@
    "name": "The Crypto Gateway - Investire in Criptovalute",
    "id": "UC9X2f4pVXSNzsJ2c6ZQVqBQ",
    "videos": [
+    {
+     "id": "gIX8yKdNdbE",
+     "title": "AAVE APP: COME FUNZIONA L’APP PER METTERE A RENDITA LE STABLECOIN",
+     "dur": 1188,
+     "date": "2026-12-01T19:47:44+00:00"
+    },
     {
      "id": "diThSn6Gi1o",
      "title": "XTB recensione e tutorial | Commissioni, ETF, PAC e Trading",
@@ -1303,12 +1309,6 @@
      "title": "BITCOIN STA MORENDO?",
      "dur": 1723,
      "date": "2026-11-10T20:40:50+00:00"
-    },
-    {
-     "id": "im-4e8CCTow",
-     "title": "PRELEVA SUBITO TUTTO QUELLO CHE HAI SU BINANCE (URGENTE!!!)",
-     "dur": 877,
-     "date": "2026-11-07T11:57:22+00:00"
     }
    ]
   },
@@ -1569,6 +1569,12 @@
    "id": "UCZp2KqGRkO1goEAaxX5Huyg",
    "videos": [
     {
+     "id": "6Dza4FZDv0A",
+     "title": "Affitto o mutuo: chi affitta e investe ha 190.000 € in meno dopo 20 anni",
+     "dur": 841,
+     "date": "2026-12-02T11:00:33+00:00"
+    },
+    {
      "id": "Wiet0gRedZw",
      "title": "A 40/50 anni non è TARDI per investire: evita 3 errori",
      "dur": 888,
@@ -1597,12 +1603,6 @@
      "title": "La pensione che non hai: l'olandese ne ha 8 volte",
      "dur": 768,
      "date": "2026-11-16T11:25:13+00:00"
-    },
-    {
-     "id": "mGdXdGufa4k",
-     "title": "Quanti soldi tenere sul conto: non sono euro, sono mesi (li calcoli così)",
-     "dur": 853,
-     "date": "2026-11-11T11:00:58+00:00"
     }
    ]
   },
@@ -1610,6 +1610,12 @@
    "name": "Financial Education",
    "id": "UCnMn36GT_H0X-w5_ckLtlgQ",
    "videos": [
+    {
+     "id": "kZh7f6fmfN0",
+     "title": "Millions will be Made‼️",
+     "dur": 3208,
+     "date": "2026-12-02T01:59:33+00:00"
+    },
     {
      "id": "kolUQ5JgC0g",
      "title": "The Next huge Move is Coming‼️",
@@ -1639,12 +1645,6 @@
      "title": "I Just Sold",
      "dur": 2384,
      "date": "2026-11-18T23:49:17+00:00"
-    },
-    {
-     "id": "n1dXGMGkorY",
-     "title": "The Unthinkable will happen to your stocks‼️",
-     "dur": 2738,
-     "date": "2026-11-17T01:32:04+00:00"
     }
    ]
   },
@@ -1990,7 +1990,7 @@
    "videos": [
     {
      "id": "C1FAEDyw1rQ",
-     "title": "Usa Queste 9 Mods su Claude e NON Raggiungerai MAI Più il Limite di Token",
+     "title": "9 MODS per Claude Che Cambieranno DAVVERO il Tuo Modo di Lavorare",
      "dur": 935,
      "date": "2026-11-28T12:02:07+00:00"
     },
@@ -2199,6 +2199,12 @@
    "id": "UCz2wzs4KacqHth7R_N5grgA",
    "videos": [
     {
+     "id": "6jIipw139c0",
+     "title": "The Market Isn't Out of Trouble Yet… This Is Why",
+     "dur": 677,
+     "date": "2026-12-02T03:52:54+00:00"
+    },
+    {
      "id": "jgIEADXFa_U",
      "title": "The Market Is Showing the Signs We've Been Waiting For",
      "dur": 808,
@@ -2227,12 +2233,6 @@
      "title": "The Market Is in Full Capitulation… But Something Is Changing",
      "dur": 845,
      "date": "2026-11-23T01:25:41+00:00"
-    },
-    {
-     "id": "4ECLohg8aio",
-     "title": "The Market Is in a Bloodbath… But Something Is Changing",
-     "dur": 863,
-     "date": "2026-11-20T23:50:24+00:00"
     }
    ]
   }
