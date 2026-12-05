@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:38:36+00:00",
+ "updated": "2026-12-05T17:10:45+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -771,6 +771,12 @@
    "id": "UCRCWJCFoZUvkkWzIqzfBy6g",
    "videos": [
     {
+     "id": "ySPD60VySFA",
+     "title": "La Finlandia si prepara davvero alla guerra con la Russia?",
+     "dur": 1646,
+     "date": "2026-12-05T11:29:38+00:00"
+    },
+    {
      "id": "0Kl-3DepV-o",
      "title": "Perché paghiamo sempre di più per possedere sempre meno",
      "dur": 1367,
@@ -799,12 +805,6 @@
      "title": "Il vero piano di Elon Musk per controllare il mondo",
      "dur": 1884,
      "date": "2026-11-16T11:56:17+00:00"
-    },
-    {
-     "id": "i1QPGm8Hi4U",
-     "title": "El Salvador ha invaso Haiti? Ecco cosa c'è dietro",
-     "dur": 866,
-     "date": "2026-11-11T11:19:18+00:00"
     }
    ]
   },
@@ -1191,6 +1191,12 @@
    "id": "UCVVX-7tHff75fRAEEEnZiAQ",
    "videos": [
     {
+     "id": "7Ha_xNbEljk",
+     "title": "Claude’s New Feature Changes AI Trading Forever.. (full guide)",
+     "dur": 977,
+     "date": "2026-12-05T16:55:53+00:00"
+    },
+    {
      "id": "PXFkyJP2xCc",
      "title": "7 Viral Claude Trading Repos I Can’t Live Without (full guide)",
      "dur": 1208,
@@ -1219,12 +1225,6 @@
      "title": "I Built an INSANE Fable 5.2 Trading Bot That Made $89,117 (Full Guide)",
      "dur": 792,
      "date": "2026-11-14T19:21:48+00:00"
-    },
-    {
-     "id": "e2Wnnu07sIw",
-     "title": "I Tested The Viral Claude Day Trader Repo (11 Free Skills)",
-     "dur": 819,
-     "date": "2026-11-12T16:43:55+00:00"
     }
    ]
   },
