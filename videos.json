@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:25:27+00:00",
+ "updated": "2026-12-06T17:04:50+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -813,6 +813,18 @@
    "id": "UCNg4RDHGls-HpbV10kWPlsw",
    "videos": [
     {
+     "id": "tM-kD2B0Yxc",
+     "title": "Una settimana per un’idea. E se la curiosità fosse un prodotto?",
+     "dur": 0,
+     "date": "2026-12-06T14:25:09+00:00"
+    },
+    {
+     "id": "Ilqq01Qnqao",
+     "title": "Vuoi Aprire Un Business Dopo L’Università? Guarda Questo Video",
+     "dur": 2985,
+     "date": "2026-12-06T12:30:16+00:00"
+    },
+    {
      "id": "iA_znIXB1Zg",
      "title": "Hanno Umiliato Il CEO Di Nvidia Jensen Huang In Diretta",
      "dur": 1229,
@@ -835,18 +847,6 @@
      "title": "Come Farti Conoscere Online Partendo Da Zero",
      "dur": 3195,
      "date": "2026-11-29T12:30:34+00:00"
-    },
-    {
-     "id": "vo74dcjtPLE",
-     "title": "Costruire Un’App Con L’AI Non È Come Te La Raccontano",
-     "dur": 2063,
-     "date": "2026-11-27T12:30:56+00:00"
-    },
-    {
-     "id": "uRMj7eRhUQA",
-     "title": "Nvidia Senza Di Lui È Durata 11 Giorni",
-     "dur": 494,
-     "date": "2026-11-25T06:00:21+00:00"
     }
    ]
   },
@@ -1989,6 +1989,12 @@
    "id": "UC1e1Xt2nsUy9lqP_R7ES5yA",
    "videos": [
     {
+     "id": "EcJloHQ92T8",
+     "title": "Ho Testato l'AI Senza CENSURE in LOCALE... E Dovresti Farlo Anche Tu",
+     "dur": 731,
+     "date": "2026-12-06T12:37:17+00:00"
+    },
+    {
      "id": "tvauJOmcqxM",
      "title": "Ho Testato i 4 Migliori OCR GRATUITI (Ecco il Migliore)",
      "dur": 1038,
@@ -2017,12 +2023,6 @@
      "title": "Abbiamo Costruito un Company Brain per 300 PERSONE (Ecco Come)",
      "dur": 924,
      "date": "2026-11-12T15:07:33+00:00"
-    },
-    {
-     "id": "hgxpjXu7kCs",
-     "title": "Come Creare un Agente Vocale AI con Claude Code (GUIDA COMPLETA)",
-     "dur": 1757,
-     "date": "2026-11-08T11:09:36+00:00"
     }
    ]
   },
@@ -2073,6 +2073,12 @@
    "id": "UCbMlkb79E12CwveGAtdFj-A",
    "videos": [
     {
+     "id": "lM-fTmwAf-E",
+     "title": "L’IA ha davvero rotto la crittografia? L’ho chiesto al crittografo più forte che conosco",
+     "dur": 4841,
+     "date": "2026-12-06T16:07:15+00:00"
+    },
+    {
      "id": "_sgPpClVXyk",
      "title": "Dopo Riemann la matematica è finita? l'ho chiesto al matematico più forte che conosco",
      "dur": 3071,
@@ -2101,12 +2107,6 @@
      "title": "Gemini 4 Hydrogen è davvero così potente? (testato personalmente)",
      "dur": 1180,
      "date": "2026-11-14T16:27:39+00:00"
-    },
-    {
-     "id": "9kJo38GyZOM",
-     "title": "Il MIGLIOR OCR AI in Locale? Ne ho Testati 3!",
-     "dur": 1061,
-     "date": "2026-11-13T15:19:35+00:00"
     }
    ]
   },
