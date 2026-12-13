@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:01:13+00:00",
+ "updated": "2026-12-13T13:19:54+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -813,10 +813,10 @@
    "id": "UCNg4RDHGls-HpbV10kWPlsw",
    "videos": [
     {
-     "id": "lXdoj80d5Bo",
-     "title": "VPS: cosa devi sapere?",
-     "dur": 0,
-     "date": "2026-12-12T11:36:02+00:00"
+     "id": "EHHG9jVwc5E",
+     "title": "Una Vera Masterclass Sul Franchising",
+     "dur": 3564,
+     "date": "2026-12-13T12:30:10+00:00"
     },
     {
      "id": "pTvA4SqwQm0",
@@ -1444,7 +1444,7 @@
    "videos": [
     {
      "id": "HkOHrgm-Sto",
-     "title": "30 BOMBE ATOMICHE esplodono SOPRA LA RUSSIA: Venivano dallo spazio",
+     "title": "COME 30 BOMBE ATOMICHE esplose SOPRA LA RUSSIA: Veniva dallo spazio",
      "dur": 720,
      "date": "2026-12-11T19:00:21+00:00"
     },
@@ -1821,6 +1821,12 @@
    "id": "UCdCpMFAeBo7nf-tmiVvQrJg",
    "videos": [
     {
+     "id": "wB8VkIAs-KE",
+     "title": "Claude adesso disegna in AutoCAD",
+     "dur": 0,
+     "date": "2026-12-13T11:31:58+00:00"
+    },
+    {
      "id": "Hs9pXtXYvVs",
      "title": "Claude ha appena lanciato le App (Aggiornamento ENORME)",
      "dur": 717,
@@ -1849,12 +1855,6 @@
      "title": "Ho Fatto Costruire a Fable 5.2 lo stesso Gioco a ogni Livello di Effort",
      "dur": 774,
      "date": "2026-11-13T15:30:20+00:00"
-    },
-    {
-     "id": "4USpQN7RKNA",
-     "title": "Ho testato Fable 5.2 contro Opus 5.5 su 6 casi d'uso reali",
-     "dur": 1106,
-     "date": "2026-11-10T17:23:11+00:00"
     }
    ]
   },
@@ -1989,6 +1989,12 @@
    "id": "UC1e1Xt2nsUy9lqP_R7ES5yA",
    "videos": [
     {
+     "id": "-TJyk3Ex9RM",
+     "title": "TUTTO Quello Che DEVI Sapere su GPT 6.3 Astra in 21 Minuti",
+     "dur": 1300,
+     "date": "2026-12-13T13:00:35+00:00"
+    },
+    {
      "id": "yAiJzrwFflM",
      "title": "Dammi 14 Minuti e Ti Farò Cambiare Idea Sui Modelli di FRONTIERA",
      "dur": 860,
@@ -2017,12 +2023,6 @@
      "title": "Ho Testato i 4 Migliori OCR GRATUITI (Ecco il Migliore)",
      "dur": 1038,
      "date": "2026-12-04T16:09:36+00:00"
-    },
-    {
-     "id": "C1FAEDyw1rQ",
-     "title": "9 MODS per Claude Che Cambieranno DAVVERO il Tuo Modo di Lavorare",
-     "dur": 935,
-     "date": "2026-11-28T12:02:07+00:00"
     }
    ]
   },
