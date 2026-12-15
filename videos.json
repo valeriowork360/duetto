@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:25:00+00:00",
+ "updated": "2026-12-15T05:01:31+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -478,7 +478,7 @@
    "videos": [
     {
      "id": "RIFaM7aZoHs",
-     "title": "MY TALK AT BLOCKCHAIN BEACH | Perpetual futures: A $30B market",
+     "title": "IL MIO INTERVENTO ALLA BLOCKCHAIN BEACH | Perpetual futures: un mercato da $30B",
      "dur": 1590,
      "date": null
     },
@@ -496,19 +496,19 @@
     },
     {
      "id": "WOR1srHK4OA",
-     "title": "TAX ALPHA for DeFi users (watch before July 30th)",
+     "title": "ALPHA FISCALE per utenti DEFI (guarda entro il 30 luglio)",
      "dur": 1049,
      "date": null
     },
     {
      "id": "A5lUqsaFv7M",
-     "title": "Between Siri AI, Fable 5, and the inference bubble | Artificial EP.6",
+     "title": "Tra Siri AI, Fable 5, e la bolla dell'inferenza | Artificiale EP.6",
      "dur": 4459,
      "date": null
     },
     {
      "id": "aaTILG8jFfA",
-     "title": "CLAUDE IS GETTING WORSE | Artificiale EP.5",
+     "title": "CLAUDE È SEMPRE PEGGIO | Artificiale EP.5",
      "dur": 4543,
      "date": null
     }
@@ -518,6 +518,12 @@
    "name": "mobility by julia reppel",
    "id": "UCjnHdA1-dtgx4xVA9QjIz7g",
    "videos": [
+    {
+     "id": "YkPkLRoetQY",
+     "title": "Sweaty 30 Min. Hip Mobility Workout With Ankle Weights",
+     "dur": 1932,
+     "date": null
+    },
     {
      "id": "dhg7nTK98II",
      "title": "If I Only Had 5 Minutes in the Morning, This is What I Would Do (Follow Along, No Talking)",
@@ -546,12 +552,6 @@
      "id": "HMFzSk65EwY",
      "title": "Run Stronger, Move Better: 45 Min. Strength + Mobility",
      "dur": 2802,
-     "date": null
-    },
-    {
-     "id": "npXnygrcqNo",
-     "title": "20 Minutes to Feel Loose and Ready Before Your First Coffee",
-     "dur": 1284,
      "date": null
     }
    ]
@@ -688,7 +688,7 @@
    "videos": [
     {
      "id": "qKroywcyk8g",
-     "title": "25 MIN FULL BODY STRETCH | Daily Routine for Pregnancy",
+     "title": "BEST PREGNANCY STRETCHES | 25 Min Full Body Daily Stretch Routine",
      "dur": 1471,
      "date": null
     },
@@ -771,6 +771,12 @@
    "id": "UCRCWJCFoZUvkkWzIqzfBy6g",
    "videos": [
     {
+     "id": "ziT2dhyhldg",
+     "title": "Perché l’Europa vuole leggere le nostre chat",
+     "dur": 1478,
+     "date": null
+    },
+    {
      "id": "7U_OV627jac",
      "title": "Il Regno Unito è prigioniero della sua geografia. Ecco perché",
      "dur": 1515,
@@ -799,12 +805,6 @@
      "title": "Se si blocca Bologna, si blocca l’Italia. Ecco perché",
      "dur": 1016,
      "date": null
-    },
-    {
-     "id": "ClzYNETzf9s",
-     "title": "L'atroce storia della spedizione Franklin",
-     "dur": 2758,
-     "date": null
     }
    ]
   },
@@ -814,7 +814,7 @@
    "videos": [
     {
      "id": "EHHG9jVwc5E",
-     "title": "Watch This Video Before Opening a Restaurant",
+     "title": "Everything You Need to Know to Open a Chain of Stores",
      "dur": 3564,
      "date": null
     },
@@ -897,40 +897,40 @@
    "id": "UCrebGs3b-Z7JLKQM2YOpUKA",
    "videos": [
     {
+     "id": "ObdfsIc7Cbc",
+     "title": "L'IA sta per stravolgere team e organizzazioni?",
+     "dur": 871,
+     "date": "2026-12-14T07:00:15+00:00"
+    },
+    {
      "id": "QSxOBIuLHC0",
-     "title": "Use AI as a shortcut, pay the price later [Vincenzo Cosenza]",
+     "title": "Se usi l'AI come scorciatoia, pagherai il prezzo [Vincenzo Cosenza]",
      "dur": 3609,
-     "date": null
+     "date": "2026-12-11T07:00:33+00:00"
     },
     {
      "id": "xKS30TCLu1s",
-     "title": "Nano Banana 3 is INSANE [full demo]",
+     "title": "Nano Banana 3 è ASSURDO [demo completa]",
      "dur": 1100,
-     "date": null
+     "date": "2026-12-10T07:00:39+00:00"
     },
     {
      "id": "Jb51ddMZkJU",
-     "title": "That's why you aren't getting results with AI",
+     "title": "Ecco perché l'AI non ti sta portando risultati",
      "dur": 582,
-     "date": null
+     "date": "2026-12-09T07:00:12+00:00"
     },
     {
      "id": "g-ueD6qd_y0",
-     "title": "Why VS Code",
+     "title": "Ecco perché non uso l'app di Claude (e cosa ti consiglio)",
      "dur": 1252,
-     "date": null
+     "date": "2026-12-07T07:00:13+00:00"
     },
     {
      "id": "WN0ZZuIJo1I",
-     "title": "Nod, the open-source alternative to Grok Bot [tutorial for beginners]",
+     "title": "Nod, l'agente personale open source [tutorial semplice]",
      "dur": 855,
-     "date": null
-    },
-    {
-     "id": "41lGD_7uEok",
-     "title": "AI is gonna change the job market forever [Francesco Marino]",
-     "dur": 2471,
-     "date": null
+     "date": "2026-12-05T07:00:01+00:00"
     }
    ]
   },
@@ -938,6 +938,12 @@
    "name": "Andrea Ciraolo",
    "id": "UCANtyg_73WZaOaQ5sCHOoLg",
    "videos": [
+    {
+     "id": "GrkgYg7JZ9s",
+     "title": "CLAUDE APPS: CREATE and INSTALL your APPS on Mac and Windows with a prompt!",
+     "dur": 1709,
+     "date": null
+    },
     {
      "id": "svCtN4YNWO8",
      "title": "GEMINI NOTEBOOK for STUDYING with AI",
@@ -966,12 +972,6 @@
      "id": "XBOFp3kiuMs",
      "title": "How to REALLY use Claude, in 3 steps",
      "dur": 2907,
-     "date": null
-    },
-    {
-     "id": "wzs1si6eD5g",
-     "title": "T3 CODE to use ALL your AIs in one place! [COMPLETE COURSE]",
-     "dur": 6483,
      "date": null
     }
    ]
@@ -1023,6 +1023,12 @@
    "id": "UCIb34uXDsfTq4PJKW0eztkA",
    "videos": [
     {
+     "id": "eWxRIT94PXM",
+     "title": "Bitcoin & Stocks Are Repeating a Dangerous Pattern into 2027",
+     "dur": 1405,
+     "date": null
+    },
+    {
      "id": "6uPS_tBW8xg",
      "title": "The Final Phase Is Here (Brace for 2008)",
      "dur": 1793,
@@ -1050,12 +1056,6 @@
      "id": "hotZx2P6Lhs",
      "title": "Bitcoin: The Cycle Is Repeating (Crypto Roadmap for 2027)",
      "dur": 2143,
-     "date": null
-    },
-    {
-     "id": "9dqZJ75Bdpg",
-     "title": "Bitcoin Capitulation Is Calling (End of The 4-Year Cycle)",
-     "dur": 1437,
      "date": null
     }
    ]
@@ -1149,6 +1149,12 @@
    "id": "UC-PQKtrPhk3JXyjUleBLgQQ",
    "videos": [
     {
+     "id": "1srF9izfP5g",
+     "title": "They’re unsexy, but these 7 free repos will print $$$ in 2027",
+     "dur": 1275,
+     "date": null
+    },
+    {
      "id": "NeomX-q4XuE",
      "title": "GPT-6.3 Astra Just Made Claude 10x Better (full setup)",
      "dur": 936,
@@ -1177,12 +1183,6 @@
      "title": "AI Agents Are Dead. Claude’s Engineers Are Building These Instead.",
      "dur": 1043,
      "date": null
-    },
-    {
-     "id": "wfSckWktjeY",
-     "title": "Claude, but 100% uncensored... it’s insane",
-     "dur": 793,
-     "date": null
     }
    ]
   },
@@ -1194,37 +1194,37 @@
      "id": "7Ha_xNbEljk",
      "title": "Claude’s New Feature Changes AI Trading Forever.. (full guide)",
      "dur": 977,
-     "date": null
+     "date": "2026-12-05T16:55:53+00:00"
     },
     {
      "id": "PXFkyJP2xCc",
      "title": "7 Viral Claude Trading Repos I Can’t Live Without (full guide)",
      "dur": 1208,
-     "date": null
+     "date": "2026-11-30T15:36:11+00:00"
     },
     {
      "id": "qklXQosyZKI",
      "title": "I Did It! I Finally Found The #1 AI Trading Bot (we’re early)",
      "dur": 1228,
-     "date": null
+     "date": "2026-11-24T21:28:35+00:00"
     },
     {
      "id": "hKstXh-zT7c",
      "title": "Claude Tested 10,000 Trading Strategies (This Won)",
      "dur": 1128,
-     "date": null
+     "date": "2026-11-23T19:20:18+00:00"
     },
     {
      "id": "gQVup8_ZTUs",
      "title": "I Turned Claude Into a 24/7 Stock Trader (made $7,762)",
      "dur": 1099,
-     "date": null
+     "date": "2026-11-16T21:17:45+00:00"
     },
     {
      "id": "3_DL87Mf4Gs",
      "title": "I Built an INSANE Fable 5.2 Trading Bot That Made $89,117 (Full Guide)",
      "dur": 792,
-     "date": null
+     "date": "2026-11-14T19:21:48+00:00"
     }
    ]
   },
@@ -1236,37 +1236,37 @@
      "id": "-KTj26PZ_5A",
      "title": "Top QUANTUM SAFE Crypto Coins To Buy Before 2027! [20x-100x]",
      "dur": 656,
-     "date": null
+     "date": "2026-12-06T18:10:53+00:00"
     },
     {
      "id": "ymaU6L4WZr0",
      "title": "How To Trade A Crypto Crash Like A Pro With AI",
      "dur": 857,
-     "date": null
+     "date": "2026-12-04T22:24:30+00:00"
     },
     {
      "id": "tAW1j5fjy4M",
      "title": "How to Hunt Trapped Long Traders Using AI",
      "dur": 391,
-     "date": null
+     "date": "2026-12-01T22:01:13+00:00"
     },
     {
      "id": "guBINvvwhbY",
      "title": "What AI Trading Will Look Like In 2027 [Future Is Now]",
      "dur": 447,
-     "date": null
+     "date": "2026-11-30T22:14:39+00:00"
     },
     {
      "id": "yA_YCOqvM_8",
      "title": "Complete Guide to Crypto AI Trading with Just $1,000 [Beginner Friendly]",
      "dur": 2096,
-     "date": null
+     "date": "2026-11-22T20:28:51+00:00"
     },
     {
      "id": "oy0N20yedzk",
      "title": "Is The Largest Crypto Crash In History Beginning?",
      "dur": 397,
-     "date": null
+     "date": "2026-11-14T16:58:22+00:00"
     }
    ]
   },
@@ -1275,40 +1275,40 @@
    "id": "UC9X2f4pVXSNzsJ2c6ZQVqBQ",
    "videos": [
     {
-     "id": "3-UjntfxKRM",
-     "title": "On-chain Portfolio | Episode 7",
-     "dur": 1420,
-     "date": null
-    },
-    {
-     "id": "78OkkyIvi4I",
-     "title": "Understanding Pendle YT (1/3 with Agaleus) | Soft Dive 12/09/26",
-     "dur": 2643,
-     "date": null
-    },
-    {
-     "id": "gfAj4BrSmEY",
-     "title": "On-chain Portfolio | Episode 6",
-     "dur": 2153,
-     "date": null
-    },
-    {
-     "id": "kBA-emM2uJg",
-     "title": "Cross-chain moves without revealing anything | Soft Dive 12/01/26",
-     "dur": 1145,
-     "date": null
-    },
-    {
      "id": "gIX8yKdNdbE",
-     "title": "AAVE APP: HOW THE STABLECOIN INCOME APP WORKS",
+     "title": "AAVE APP: COME FUNZIONA L’APP PER METTERE A RENDITA LE STABLECOIN",
      "dur": 1187,
-     "date": null
+     "date": "2026-12-01T19:47:44+00:00"
     },
     {
      "id": "diThSn6Gi1o",
-     "title": "XTB Review and Tutorial | Commissions, ETFs, PACs, and Trading",
+     "title": "XTB recensione e tutorial | Commissioni, ETF, PAC e Trading",
      "dur": 2489,
-     "date": null
+     "date": "2026-11-29T18:30:01+00:00"
+    },
+    {
+     "id": "yuvZRxakd9A",
+     "title": "IPO ANTHROPIC: come partecipare dall’ITALIA passo dopo passo",
+     "dur": 868,
+     "date": "2026-11-17T17:30:28+00:00"
+    },
+    {
+     "id": "068s4vfsLe8",
+     "title": "PERCHÈ BITCOIN E CRYPTO CONTINUANO A CROLLARE? (DOBBIAMO PARLARE...)",
+     "dur": 1476,
+     "date": "2026-11-15T14:33:24+00:00"
+    },
+    {
+     "id": "Evdnybw0s8I",
+     "title": "IPO ANTHROPIC: tutto quello che devi sapere PRIMA del debutto",
+     "dur": 1661,
+     "date": "2026-11-12T17:30:39+00:00"
+    },
+    {
+     "id": "Fkb5TmkIwkw",
+     "title": "BITCOIN STA MORENDO?",
+     "dur": 1723,
+     "date": "2026-11-10T20:40:50+00:00"
     }
    ]
   },
@@ -1316,6 +1316,12 @@
    "name": "Joseph Martin",
    "id": "UC4yFUEcq0SGs3_BHxF9q5Ww",
    "videos": [
+    {
+     "id": "2szv8N1V6N4",
+     "title": "How to Fix Sloppy Kling 4.5 Scenes with GPT Image 2.6",
+     "dur": 442,
+     "date": null
+    },
     {
      "id": "Hu6dMSoglMw",
      "title": "I Tested Cheap vs Expensive AI Video Models",
@@ -1345,12 +1351,6 @@
      "title": "I Tried The New ElevenLabs so You Don't Have to...",
      "dur": 509,
      "date": null
-    },
-    {
-     "id": "lOeeEeTlGQE",
-     "title": "I Tested MAGI-2 so You Don't Have to...",
-     "dur": 931,
-     "date": null
     }
    ]
   },
@@ -1358,6 +1358,12 @@
    "name": "Ingegneri in Borsa",
    "id": "UC0zbDQUYqdac-UPHPTTIjwQ",
    "videos": [
+    {
+     "id": "7ATElxzDln8",
+     "title": "The REAL PROBLEM with CRYPTO isn't just the CRASH",
+     "dur": 521,
+     "date": null
+    },
     {
      "id": "zoCHVi_-6bk",
      "title": "Is Italy becoming a DATA CENTER PARADISE?",
@@ -1386,12 +1392,6 @@
      "id": "mdMSaMmaGqw",
      "title": "The INSANE PARADOX of OIL companies' RECORD PROFITS?",
      "dur": 1348,
-     "date": null
-    },
-    {
-     "id": "0PpcS0oImbg",
-     "title": "Did TRUMP LOSE and is WALL STREET in a PANIC now?",
-     "dur": 725,
      "date": null
     }
    ]
@@ -1444,39 +1444,39 @@
    "videos": [
     {
      "id": "HkOHrgm-Sto",
-     "title": "LIKE 30 ATOMIC BOMBS exploded OVER RUSSIA: It came from space",
+     "title": "COME 30 BOMBE ATOMICHE esplose SOPRA LA RUSSIA: Veniva dallo spazio",
      "dur": 720,
-     "date": null
+     "date": "2026-12-11T19:00:21+00:00"
     },
     {
      "id": "ZW6njHCVXCI",
-     "title": "He lived in Chernobyl for radiation treatment - today he is a ruthless sniper - Mykola Voronin",
+     "title": "Viveva a CHERNOBYL per farsi curare dalle RADIAZIONI - OGGI è uno SPIETATO CECCHINO - Mykola Voronin",
      "dur": 1689,
-     "date": null
+     "date": "2026-12-04T17:00:13+00:00"
     },
     {
      "id": "yXJV7TKXbPM",
-     "title": "Burning $2 Trillion for a CHINESE SPY LOVER - The Scandal and History of NVIDIA",
+     "title": "Bruciare 2.000 miliardi per UN’AMANTE SPIA CINESE - Lo scandalo e la storia di NVIDIA",
      "dur": 1643,
-     "date": null
+     "date": "2026-11-24T17:43:52+00:00"
     },
     {
      "id": "J7ltqjv8vNQ",
-     "title": "THE CASE THAT SHOCKED THE WORLD - Lindsay Clancy - GUILTY or INSANE?",
+     "title": "IL CASO che HA SCONVOLTO IL MONDO - Lindsay Clancy - COLPEVOLE o INFERMA?",
      "dur": 1545,
-     "date": null
+     "date": "2026-11-18T17:04:07+00:00"
     },
     {
      "id": "ITCr4ecdzBQ",
-     "title": "1 million people GET SICK from PLAYING GTA6",
+     "title": "1 milione di persone MALATE per GIOCARE a GTA6",
      "dur": 1773,
-     "date": null
+     "date": "2026-11-12T17:49:58+00:00"
     },
     {
      "id": "d_2lvrt78hE",
-     "title": "WHAT HAPPENED to THE LINE? The $8,000,000,000,000 mega city in the DESERT?",
+     "title": "MA CHE È SUCCESSO a THE LINE? La mega città nel DESERTO da 8.000.000.000.000$?",
      "dur": 1195,
-     "date": null
+     "date": "2026-11-06T17:03:31+00:00"
     }
    ]
   },
@@ -1492,7 +1492,7 @@
     },
     {
      "id": "lwSVkTCLgIM",
-     "title": "HO FOTOGRAFATO ANDROMEDA IN MENO DI 2 ORE 🤯 Seestar S50 Pro",
+     "title": "SEMBRANO FINTE MA LE HO SCATTATE IO 🤯 Seestar S50 Pro",
      "dur": 1424,
      "date": null
     },
@@ -1569,6 +1569,12 @@
    "id": "UCZp2KqGRkO1goEAaxX5Huyg",
    "videos": [
     {
+     "id": "vl2CioMiQqE",
+     "title": "How much do you earn in Italy compared to others: the city matters, not the amount",
+     "dur": 815,
+     "date": null
+    },
+    {
      "id": "deh2cCTT27I",
      "title": "The Best Savings Accounts Between 4.5% and 4%: Do Your Math Before Choosing",
      "dur": 1376,
@@ -1597,12 +1603,6 @@
      "title": "Gold Crashes and Doesn't Protect: Central Banks Buy, But Don't Copy It",
      "dur": 782,
      "date": null
-    },
-    {
-     "id": "XyswxFiX8qY",
-     "title": "Markets are Falling: it's not the AI BUBBLE you should be worried about",
-     "dur": 1217,
-     "date": null
     }
    ]
   },
@@ -1610,6 +1610,12 @@
    "name": "Financial Education",
    "id": "UCnMn36GT_H0X-w5_ckLtlgQ",
    "videos": [
+    {
+     "id": "QQhay_ggfAw",
+     "title": "New millionaires will be minted‼️",
+     "dur": 2385,
+     "date": null
+    },
     {
      "id": "rJ3jb_sdcow",
      "title": "Everything just changed for Stocks‼️",
@@ -1638,12 +1644,6 @@
      "id": "kolUQ5JgC0g",
      "title": "The Next huge Move is Coming‼️",
      "dur": 2385,
-     "date": null
-    },
-    {
-     "id": "rWGCYCtZMKM",
-     "title": "Biggest Move since 2000‼️",
-     "dur": 2337,
      "date": null
     }
    ]
@@ -1695,40 +1695,40 @@
    "id": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "videos": [
     {
+     "id": "-TKvXpmISKE",
+     "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+     "dur": 4216,
+     "date": "2026-12-14T18:30:27+00:00"
+    },
+    {
      "id": "Y5j_E1g_5r8",
      "title": "GPT-6.3 Astra is Unbelievable",
      "dur": 1467,
-     "date": null
+     "date": "2026-12-12T04:20:30+00:00"
     },
     {
      "id": "oYPrhYiPaMY",
      "title": "Build a 1-Person Business with AI Agents",
      "dur": 2397,
-     "date": null
+     "date": "2026-12-09T20:30:09+00:00"
     },
     {
      "id": "_EoL9DN3Bx8",
      "title": "How to go viral (without getting lucky)",
      "dur": 2899,
-     "date": null
+     "date": "2026-12-07T17:00:03+00:00"
     },
     {
      "id": "fEq_UxAnMVg",
      "title": "Voice AI is getting too good",
      "dur": 2794,
-     "date": null
+     "date": "2026-12-03T16:00:03+00:00"
     },
     {
      "id": "MVUWsJIktdA",
      "title": "Open Source + AI is Creating Millionaires",
      "dur": 2259,
-     "date": null
-    },
-    {
-     "id": "TXzJ4pGW59o",
-     "title": "Robots are the new apps (and you’re early)",
-     "dur": 2947,
-     "date": null
+     "date": "2026-11-30T18:05:33+00:00"
     }
    ]
   },
@@ -1737,40 +1737,40 @@
    "id": "UCkkP8HpQG0LuMzGUMJzLEMw",
    "videos": [
     {
+     "id": "GtOu7eTEaEk",
+     "title": "Bitcoin bottom a 40.000: i segnali di questa settimana",
+     "dur": 1233,
+     "date": "2026-12-14T17:00:02+00:00"
+    },
+    {
      "id": "cDlYzSG7eXo",
-     "title": "Bitcoin vs. Wall Street: The Chart That Decides the Bear Market",
+     "title": "Bitcoin vs Wall Street: il grafico che decide il bear market",
      "dur": 772,
-     "date": null
+     "date": "2026-12-11T18:23:58+00:00"
     },
     {
      "id": "utL4pPZosu0",
      "title": "Bitcoin: l'unica grande chance dopo il crollo",
      "dur": 976,
-     "date": null
+     "date": "2026-12-09T17:00:12+00:00"
     },
     {
      "id": "yyWVE-w3GPo",
-     "title": "Bitcoin crash: is the capitulation over? Watch out for Sunday.",
+     "title": "Bitcoin crash: capitolazione finita? Attenzione a domenica",
      "dur": 1130,
-     "date": null
+     "date": "2026-12-07T17:00:06+00:00"
     },
     {
      "id": "FdJNZiSFu5E",
-     "title": "Bitcoin: The Long-Term Trend Is at Risk",
+     "title": "Bitcoin: il trend di lungo periodo è in pericolo",
      "dur": 1208,
-     "date": null
+     "date": "2026-12-04T17:00:11+00:00"
     },
     {
      "id": "51czFDy8UJs",
-     "title": "Bitcoin panic selling: Imminent danger",
+     "title": "Panic selling su Bitcoin: Pericolo imminente",
      "dur": 1027,
-     "date": null
-    },
-    {
-     "id": "qU-HmLnWO5k",
-     "title": "Bitcoin: Watch out for December, it’s always been like this in bear markets",
-     "dur": 1062,
-     "date": null
+     "date": "2026-12-03T11:39:50+00:00"
     }
    ]
   },
@@ -1863,40 +1863,40 @@
    "id": "UCngfIs8G9JHVTeyXPEyb_tQ",
    "videos": [
     {
+     "id": "VTWGcQPmqsE",
+     "title": "La Strategia in opzioni con cui iniziare: Iron Condor (e aggiustamenti)",
+     "dur": 2873,
+     "date": "2026-12-14T14:13:59+00:00"
+    },
+    {
      "id": "qUP5yb3DnQk",
-     "title": "Is Bitcoin at Risk from AI? Can it Really Cause a COLLAPSE (with @lopsvito)",
+     "title": "Il Rischio di Bitcoin è l'AI: può davvero farlo FALLIRE (con @lopsvito)",
      "dur": 3346,
-     "date": null
+     "date": "2026-12-11T14:30:48+00:00"
     },
     {
      "id": "m-iWAMyBB3c",
-     "title": "Market Crash: How I Protected My Portfolio (Avoiding These MISTAKES)",
+     "title": "Il Mercato Crolla: come ho Protetto il portafoglio (evitando questo ERRORI)",
      "dur": 3470,
-     "date": null
+     "date": "2026-12-09T14:51:17+00:00"
     },
     {
      "id": "RgB1kxglJ6g",
-     "title": "Why Your PAC Isn't Making 7% Every Year: The Compound Interest Fallacy",
+     "title": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
      "dur": 2627,
-     "date": null
+     "date": "2026-12-07T14:02:55+00:00"
     },
     {
      "id": "WclvRCsBSl8",
-     "title": "Volatility: The Tax You Pay Without Knowing It (And How to Reduce It)",
+     "title": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
      "dur": 2722,
-     "date": null
+     "date": "2026-12-04T14:35:39+00:00"
     },
     {
      "id": "W-EeCjrJ3qM",
-     "title": "Portfolio Live Stream",
+     "title": "Come Ribilancio il mio Portafoglio Rotazionale (con l'AI di @quantaste )",
      "dur": 1833,
-     "date": null
-    },
-    {
-     "id": "fanj6AutdD8",
-     "title": "Warren Buffet's Legacy: The 7 Golden Rules of His Method",
-     "dur": 1704,
-     "date": null
+     "date": "2026-12-03T10:53:42+00:00"
     }
    ]
   },
@@ -1905,40 +1905,40 @@
    "id": "UCyeE5RmrX5foJY_wGX-YPqA",
    "videos": [
     {
+     "id": "L5mUVvV1rmc",
+     "title": "BITCOIN: TE NE ACCORGERAI QUANDO SARA' TROPPO TARDI... ALTCOINS attenzione",
+     "dur": 685,
+     "date": "2026-12-14T16:30:11+00:00"
+    },
+    {
      "id": "5F0z-0c6NGU",
-     "title": "STRANGE COINCIDENCES ON BITCOIN...",
+     "title": "STRANE COINCIDENZE SU BITCOIN...",
      "dur": 783,
-     "date": null
+     "date": "2026-12-09T16:22:07+00:00"
     },
     {
      "id": "fvCi3DN1iDk",
-     "title": "🚨 BITCOIN: BOTTOM PROCESS.. ALTCOINS are moving",
+     "title": "🚨 BITCOIN: PROCESSO DI BOTTOM.. ALTCOINS si muovono",
      "dur": 650,
-     "date": null
+     "date": "2026-12-06T19:50:58+00:00"
     },
     {
      "id": "v6xzOOk8kxs",
-     "title": "🚨 TOTAL CAPITULATION... BITCOIN / ALTCOINS: WHAT I EXPECT NOW",
+     "title": "🚨 CAPITOLAZIONE TOTALE.. BITCOIN / ALTCOINS: COSA MI ASPETTO ORA",
      "dur": 620,
-     "date": null
+     "date": "2026-12-05T07:13:55+00:00"
     },
     {
      "id": "4SVHKPJBRjA",
-     "title": "🚨 URGENT: IT'S OVER... THE WORLD WILL NEVER BE THE SAME...",
+     "title": "🚨 URGENTE: E' FINITA... IL MONDO NON SARA' PIU' COME PRIMA...",
      "dur": 617,
-     "date": null
+     "date": "2026-12-03T07:44:52+00:00"
     },
     {
      "id": "qBa6aYsOTu0",
-     "title": "🚨 BREAKING: COULD ANTHROPIC ANNOUNCE THE END OF ENCRYPTION TODAY? Bitcoin: what's happening",
+     "title": "🚨 BREAKING: OGGI ANTHROPIC POTREBBE ANNUCIARE LA FINE DELLA CRITTOGRAFIA? Bitcoin: cosa succede",
      "dur": 591,
-     "date": null
-    },
-    {
-     "id": "PeAJxo-KegI",
-     "title": "🔥 BITCOIN / ALTCOINS.. THE MOMENT YOU’VE BEEN WAITING FOR IS HERE",
-     "dur": 726,
-     "date": null
+     "date": "2026-11-30T16:18:47+00:00"
     }
    ]
   },
@@ -2031,40 +2031,40 @@
    "id": "UCY3TW6Oj67m6su5oiE80LwA",
    "videos": [
     {
+     "id": "KMwkLEW5-3g",
+     "title": "L’IA minaccia BITCOIN anche senza Computer Quantistici? 🚨 CryptoMonday NEWS w50/'26",
+     "dur": 2176,
+     "date": "2026-12-14T11:51:53+00:00"
+    },
+    {
      "id": "4dHGMGJ3yRk",
-     "title": "I gave 100 USDC to a sub-account, NOT the Keys to an AI",
+     "title": "Ho dato 100 USDC a un sub-account, NON le Chiavi a un AI",
      "dur": 1590,
-     "date": null
+     "date": "2026-12-11T12:00:25+00:00"
     },
     {
      "id": "X7wppwYTocI",
-     "title": "The Worst-Case Scenario for Bitcoin and Crypto with Quantum Computers",
+     "title": "Il Caso Peggiore per Bitcoin e Crypto con il Quantum Computer",
      "dur": 709,
-     "date": null
+     "date": "2026-12-10T12:00:07+00:00"
     },
     {
      "id": "arIHCEqZzYE",
      "title": "Human vs AI",
      "dur": 277,
-     "date": null
+     "date": "2026-12-08T18:00:07+00:00"
     },
     {
      "id": "dfW85gxQkrM",
-     "title": "NEVER-BEFORE-SEEN FEAR in Bitcoin and Crypto 🚨 CryptoMonday NEWS w49/'26",
+     "title": "PAURA MAI vista prima su Bitcoin e Crypto 🚨 CryptoMonday NEWS w49/'26",
      "dur": 2259,
-     "date": null
+     "date": "2026-12-07T12:11:29+00:00"
     },
     {
      "id": "OksjYm6g7fQ",
-     "title": "Shadows over Bitcoin",
+     "title": "Ombre su Bitcoin",
      "dur": 1164,
-     "date": null
-    },
-    {
-     "id": "4tOzBOU7PUA",
-     "title": "Bitcoin Death Cross ☠️ Here’s what happened in the past... CryptoMonday NEWS w48/'26",
-     "dur": 1898,
-     "date": null
+     "date": "2026-12-03T11:00:05+00:00"
     }
    ]
   },
@@ -2074,39 +2074,39 @@
    "videos": [
     {
      "id": "Al_qcEKXb3s",
-     "title": "GPT-6.3 Astra tested with REAL-WORLD use cases!",
+     "title": "Ho fatto degli esperimenti ASSURDI con GPT-6.3 Astra",
      "dur": 1383,
-     "date": null
+     "date": "2026-12-12T17:40:45+00:00"
     },
     {
      "id": "zmxV1lVpq5s",
-     "title": "He wanted to run a massive AI on his PC. That’s how Colibrì was born",
+     "title": "Voleva far girare un’AI enorme sul suo PC. Così è nato Colibrì",
      "dur": 4849,
-     "date": null
+     "date": "2026-12-11T18:55:53+00:00"
     },
     {
      "id": "cypSNu8peA4",
-     "title": "I downloaded Qwen 4 35B. Look at what I built with it on my PC",
+     "title": "Ho scaricato Qwen 4 35B. Guarda cosa ci ho costruito sul mio PC",
      "dur": 1551,
-     "date": null
+     "date": "2026-12-07T17:48:29+00:00"
     },
     {
      "id": "lM-fTmwAf-E",
-     "title": "Has AI really broken encryption? I asked the best cryptographer I know",
+     "title": "L’IA ha davvero rotto la crittografia? L’ho chiesto al crittografo più forte che conosco",
      "dur": 4841,
-     "date": null
+     "date": "2026-12-06T16:07:15+00:00"
     },
     {
      "id": "_sgPpClVXyk",
-     "title": "Is mathematics finished after Riemann? I asked the best mathematician I know",
+     "title": "Dopo Riemann la matematica è finita? l'ho chiesto al matematico più forte che conosco",
      "dur": 3071,
-     "date": null
+     "date": "2026-11-28T15:27:02+00:00"
     },
     {
      "id": "UADi4NXqa9g",
-     "title": "The future is in looping. GLM 5.4 confirms it!",
+     "title": "Il futuro è nel looping. GLM 5.4 ce lo conferma!",
      "dur": 1119,
-     "date": null
+     "date": "2026-11-24T15:52:21+00:00"
     }
    ]
   },
@@ -2199,6 +2199,12 @@
    "id": "UCz2wzs4KacqHth7R_N5grgA",
    "videos": [
     {
+     "id": "WkzFJheUYuQ",
+     "title": "Everything Looks Wrong… Except One Thing",
+     "dur": 725,
+     "date": null
+    },
+    {
      "id": "sWivu5O-LVc",
      "title": "Wall Street Is Sending a Warning Bitcoin Investors Can't Ignore",
      "dur": 757,
@@ -2226,12 +2232,6 @@
      "id": "6jIipw139c0",
      "title": "The Market Isn't Out of Trouble Yet… This Is Why",
      "dur": 677,
-     "date": null
-    },
-    {
-     "id": "jgIEADXFa_U",
-     "title": "The Market Is Showing the Signs We've Been Waiting For",
-     "dur": 808,
      "date": null
     }
    ]
