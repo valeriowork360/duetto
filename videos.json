@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:45:32+00:00",
+ "updated": "2026-12-17T15:03:29+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -519,6 +519,12 @@
    "id": "UCjnHdA1-dtgx4xVA9QjIz7g",
    "videos": [
     {
+     "id": "PGI66aG8x4E",
+     "title": "The 10 Min. Reset Your Body Craves After Travel (Mobility + Stretch)",
+     "dur": 772,
+     "date": "2026-12-17T06:30:18+00:00"
+    },
+    {
      "id": "YkPkLRoetQY",
      "title": "Sweaty 30 Min. Hip Mobility Workout With Ankle Weights",
      "dur": 1932,
@@ -547,12 +553,6 @@
      "title": "Stop Doing Crunches. Do This for Core Stability (10 Minutes).",
      "dur": 686,
      "date": "2026-11-30T06:30:20+00:00"
-    },
-    {
-     "id": "HMFzSk65EwY",
-     "title": "Run Stronger, Move Better: 45 Min. Strength + Mobility",
-     "dur": 2802,
-     "date": "2026-11-26T06:30:20+00:00"
     }
    ]
   },
@@ -648,37 +648,37 @@
      "id": "mHJq2Izisb8",
      "title": "30 MIN Full Body HIIT (No equipment workout) 🔥 With low impact modifications!",
      "dur": 2097,
-     "date": null
+     "date": "2026-11-25T13:28:30+00:00"
     },
     {
      "id": "2NbL_byl370",
      "title": "30 MIN Full Body Strength // Dumbbells Only Push Workout 💪🏻",
      "dur": 2004,
-     "date": null
+     "date": "2026-11-09T12:59:48+00:00"
     },
     {
      "id": "jtkzn_Y3jJ8",
      "title": "60 MIN Full Body Strength & Conditioning Workout  // The HR App turns one! 🥳",
      "dur": 3757,
-     "date": null
+     "date": "2026-09-25T12:59:46+00:00"
     },
     {
      "id": "n7F9xl4A6Vo",
      "title": "45 MIN Full Body Strength / CONSTRUCT 8 Week Training Program",
      "dur": 2857,
-     "date": null
+     "date": "2026-09-14T14:30:22+00:00"
     },
     {
      "id": "qnLAXQavkfo",
      "title": "40 MIN Glute Workout // New SHAPE Glutes & Core Program",
      "dur": 2571,
-     "date": null
+     "date": "2026-08-17T14:27:53+00:00"
     },
     {
      "id": "zBTz636KeMA",
      "title": "30 MIN Full Body HIIT Workout (No Equipment)",
      "dur": 1956,
-     "date": null
+     "date": "2026-07-13T12:00:14+00:00"
     }
    ]
   },
@@ -688,39 +688,39 @@
    "videos": [
     {
      "id": "hk3qDhJ3TdI",
-     "title": "25 MIN FULL BODY WORKOUT | Daily Pregnancy Exercises (No Equipment)",
+     "title": "25 MIN DAILY PREGNANCY WORKOUT | Full Body, No Equipment",
      "dur": 1828,
-     "date": null
+     "date": "2026-12-16T17:59:09+00:00"
     },
     {
      "id": "qKroywcyk8g",
-     "title": "BEST PREGNANCY STRETCHES | 25 Min Full Body Daily Stretch Routine",
+     "title": "25 MIN DAILY PREGNANCY STRETCH | Full Body Stretching Routine",
      "dur": 1471,
-     "date": null
+     "date": "2026-12-09T17:00:06+00:00"
     },
     {
      "id": "mLKq41p_Gmk",
      "title": "20 MIN FULL BODY STRENGTH WORKOUT | At Home with Dumbbells (Pregnancy Friendly)",
      "dur": 1426,
-     "date": null
+     "date": "2026-12-03T17:00:10+00:00"
     },
     {
      "id": "H90XDZVHKHI",
      "title": "25 MIN BIRTH BALL EXERCISES (MadFit App Prenatal Program)",
      "dur": 1556,
-     "date": null
+     "date": "2026-11-02T16:30:38+00:00"
     },
     {
      "id": "rbUl0AyD1Dk",
      "title": "30 DAY HOME WORKOUT CHALLENGE | FREE Full Body Workout Plan",
      "dur": 531,
-     "date": null
+     "date": "2026-10-30T15:30:34+00:00"
     },
     {
      "id": "OIpQ9jnUH1c",
      "title": "45 MIN FULL BODY STRENGTH + BALANCE WORKOUT (MadFit App Prenatal Program)",
      "dur": 2792,
-     "date": null
+     "date": "2026-10-26T15:45:18+00:00"
     }
    ]
   },
@@ -855,6 +855,12 @@
    "id": "UCPGrgwfbkjTIgPoOh2q1BAg",
    "videos": [
     {
+     "id": "hkMvZsa8s8g",
+     "title": "Director just destroyed all other AI agents… it’s insane",
+     "dur": 2769,
+     "date": "2026-12-17T14:11:52+00:00"
+    },
+    {
      "id": "xvBzC-o7LcA",
      "title": "Qwen 4, but 100% uncensored... it's insane",
      "dur": 2111,
@@ -883,12 +889,6 @@
      "title": "RSI is here?! GPT 6.2 is “high” on recursive self-improvement",
      "dur": 1630,
      "date": "2026-11-17T22:37:19+00:00"
-    },
-    {
-     "id": "7-Tj5qaOUbc",
-     "title": "Build your own open-source Grok Bot, here’s how",
-     "dur": 3415,
-     "date": "2026-11-15T23:15:15+00:00"
     }
    ]
   },
@@ -896,6 +896,12 @@
    "name": "Raffaele Gaito",
    "id": "UCrebGs3b-Z7JLKQM2YOpUKA",
    "videos": [
+    {
+     "id": "XmVKFX5oT_s",
+     "title": "GPT 6.3 Astra fa delle cose INCREDIBILI",
+     "dur": 493,
+     "date": "2026-12-17T07:00:18+00:00"
+    },
     {
      "id": "W7yaKbaecAs",
      "title": "Ho provato Skydive e sono ancora più sconvolto",
@@ -925,12 +931,6 @@
      "title": "Nano Banana 3 è ASSURDO [demo completa]",
      "dur": 1100,
      "date": "2026-12-10T07:00:39+00:00"
-    },
-    {
-     "id": "Jb51ddMZkJU",
-     "title": "Ecco perché l'AI non ti sta portando risultati",
-     "dur": 582,
-     "date": "2026-12-09T07:00:12+00:00"
     }
    ]
   },
@@ -1068,37 +1068,37 @@
      "id": "IiVWrpdPwoI",
      "title": "The Next 10 trading days will change lives😳‼️",
      "dur": 3257,
-     "date": null
+     "date": "2026-12-16T00:24:51+00:00"
     },
     {
      "id": "8K7Bq9MejhM",
      "title": "1 in 27 year Market Move😳‼️",
      "dur": 3000,
-     "date": null
+     "date": "2026-12-10T22:37:42+00:00"
     },
     {
      "id": "EDKHFut8smc",
      "title": "The 1 stock will change lives in 2027‼️",
      "dur": 2286,
-     "date": null
+     "date": "2026-12-08T23:50:39+00:00"
     },
     {
      "id": "PsoUPc09IAY",
      "title": "Biggest Panic Selloff in years‼️",
      "dur": 2393,
-     "date": null
+     "date": "2026-12-04T22:01:37+00:00"
     },
     {
      "id": "1vnSrOvMjNI",
      "title": "It's crashing‼️",
      "dur": 2629,
-     "date": null
+     "date": "2026-12-03T02:23:56+00:00"
     },
     {
      "id": "YUzb-q54dk4",
      "title": "The Best Buying Opportunity in YEARS‼️",
      "dur": 2685,
-     "date": null
+     "date": "2026-11-25T01:26:55+00:00"
     }
    ]
   },
@@ -1110,37 +1110,37 @@
      "id": "d-A-5c1XdjU",
      "title": "Part 2 (our thoughts): Tesla AGM Live + SpaceX Merger Scenarios 📈",
      "dur": 2139,
-     "date": null
+     "date": "2026-12-04T19:20:08+00:00"
     },
     {
      "id": "BZsT7QifS9o",
      "title": "🇫🇷 France is falling. The West must wake up, FAST!",
      "dur": 164,
-     "date": null
+     "date": "2026-10-17T22:01:23+00:00"
     },
     {
      "id": "HVCjCIqe7H0",
      "title": "How To Catch WINNERS EARLY  Before The Crowd",
      "dur": 1874,
-     "date": null
+     "date": "2026-09-17T20:41:08+00:00"
     },
     {
      "id": "64RzanA4oWA",
      "title": "Who Wins the CAPEX Wars in Age of AGI  Answer will surprise you!",
      "dur": 1342,
-     "date": null
+     "date": "2026-07-30T17:00:06+00:00"
     },
     {
      "id": "PY6tRpYwZDw",
      "title": "FULL VERSION: Bitcoin Flashes End of Bear  ETF Inflows Return & Mixed CAGRs out to 2045",
      "dur": 1160,
-     "date": null
+     "date": "2026-07-20T20:48:22+00:00"
     },
     {
      "id": "QGcKwCOqeXA",
      "title": "🏖️ The IA Retirement Model: How Much You Need & When You Can Finally Retire",
      "dur": 381,
-     "date": null
+     "date": "2026-03-04T19:15:06+00:00"
     }
    ]
   },
@@ -1275,40 +1275,40 @@
    "id": "UC9X2f4pVXSNzsJ2c6ZQVqBQ",
    "videos": [
     {
-     "id": "rcScUfJPeSo",
-     "title": "The Dashboard for Pendle YT (2/3 with Agaleus) | Soft Dive 12/16/26",
-     "dur": 5787,
-     "date": null
-    },
-    {
      "id": "LeQwtSvj620",
-     "title": "BINANCE CLOSING IN ITALY ON DECEMBER 31: LAST CALL TO WITHDRAW!",
+     "title": "BINANCE CHIUDE IN ITALIA IL 31 DICEMBRE: ULTIMA CHIAMATA PER PRELEVARE!",
      "dur": 906,
-     "date": null
+     "date": "2026-12-15T19:03:34+00:00"
     },
     {
-     "id": "3-UjntfxKRM",
-     "title": "On-chain Portfolio | Episode 7",
-     "dur": 1420,
-     "date": null
+     "id": "gIX8yKdNdbE",
+     "title": "AAVE APP: COME FUNZIONA L’APP PER METTERE A RENDITA LE STABLECOIN",
+     "dur": 1187,
+     "date": "2026-12-01T19:47:44+00:00"
     },
     {
-     "id": "78OkkyIvi4I",
-     "title": "Understanding Pendle YT (1/3 with Agaleus) | Soft Dive 12/09/26",
-     "dur": 2643,
-     "date": null
+     "id": "diThSn6Gi1o",
+     "title": "XTB recensione e tutorial | Commissioni, ETF, PAC e Trading",
+     "dur": 2489,
+     "date": "2026-11-29T18:30:01+00:00"
     },
     {
-     "id": "gfAj4BrSmEY",
-     "title": "On-chain Portfolio | Episode 6",
-     "dur": 2153,
-     "date": null
+     "id": "yuvZRxakd9A",
+     "title": "IPO ANTHROPIC: come partecipare dall’ITALIA passo dopo passo",
+     "dur": 868,
+     "date": "2026-11-17T17:30:28+00:00"
     },
     {
-     "id": "kBA-emM2uJg",
-     "title": "Movimenti Cross-chain senza rivelare niente I Soft Dive 01.12.26",
-     "dur": 1145,
-     "date": null
+     "id": "068s4vfsLe8",
+     "title": "PERCHÈ BITCOIN E CRYPTO CONTINUANO A CROLLARE? (DOBBIAMO PARLARE...)",
+     "dur": 1476,
+     "date": "2026-11-15T14:33:24+00:00"
+    },
+    {
+     "id": "Evdnybw0s8I",
+     "title": "IPO ANTHROPIC: tutto quello che devi sapere PRIMA del debutto",
+     "dur": 1661,
+     "date": "2026-11-12T17:30:39+00:00"
     }
    ]
   },
@@ -1316,6 +1316,12 @@
    "name": "Joseph Martin",
    "id": "UC4yFUEcq0SGs3_BHxF9q5Ww",
    "videos": [
+    {
+     "id": "tM1GcjPi72o",
+     "title": "I Tested Muse Video 2.0 so You Don't Have to...",
+     "dur": 609,
+     "date": "2026-12-17T14:25:02+00:00"
+    },
     {
      "id": "rE-nL5Txphg",
      "title": "I Tested Happy Wan vs Seedance 2.5 (Shocking Results)",
@@ -1345,12 +1351,6 @@
      "title": "I Tried Happy Wan so You Don't Have to...",
      "dur": 850,
      "date": "2026-12-07T23:26:13+00:00"
-    },
-    {
-     "id": "QdeFByjpHbk",
-     "title": "Don't Animate with Seedance 2.5 Until You Watch This...",
-     "dur": 874,
-     "date": "2026-12-04T18:58:50+00:00"
     }
    ]
   },
@@ -1360,39 +1360,39 @@
    "videos": [
     {
      "id": "7ATElxzDln8",
-     "title": "The REAL PROBLEM with CRYPTO isn't just the CRASH",
+     "title": "Il VERO PROBLEMA delle CRYPTO non è SOLTANTO il CROLLO",
      "dur": 521,
-     "date": null
+     "date": "2026-12-14T17:05:32+00:00"
     },
     {
      "id": "zoCHVi_-6bk",
-     "title": "Is Italy becoming a DATA CENTER PARADISE?",
+     "title": "L'ITALIA sta diventando il PARADISO dei DATA CENTER?",
      "dur": 934,
-     "date": null
+     "date": "2026-12-03T17:38:53+00:00"
     },
     {
      "id": "rnpLdtQVrxo",
-     "title": "The Gigantic Trap into which Germany fell",
+     "title": "La GIGANTESCA TRAPPOLA in cui è CADUTA la GERMANIA",
      "dur": 1061,
-     "date": null
+     "date": "2026-11-29T17:03:41+00:00"
     },
     {
      "id": "WZnRAiQ2nfw",
      "title": "La GIGANTESCA TRAPPOLA che può far SCOPPIARE la BOLLA dell'AI?",
      "dur": 1052,
-     "date": null
+     "date": "2026-11-26T17:54:50+00:00"
     },
     {
      "id": "rPp0Y362ylI",
-     "title": "Is RYANAIR Preparing for an UNPRECEDENTED PRICE HIKE?",
+     "title": "RYANAIR sta preparando un AUMENTO dei PREZZI SENZA PRECEDENTI?",
      "dur": 1333,
-     "date": null
+     "date": "2026-11-19T17:08:34+00:00"
     },
     {
      "id": "mdMSaMmaGqw",
-     "title": "The INSANE PARADOX of OIL companies' RECORD PROFITS?",
+     "title": "Il FOLLE PARADOSSO dei PROFITTI RECORD delle compagnie PETROLIFERE?",
      "dur": 1348,
-     "date": null
+     "date": "2026-11-16T17:33:35+00:00"
     }
    ]
   },
@@ -1444,39 +1444,39 @@
    "videos": [
     {
      "id": "1rubBs-CuF8",
-     "title": "THE MOST DEVASTATING TORNADO of the CENTURY - The Joplin disaster",
+     "title": "IL TORNADO PIÙ DEVASTANTE del SECOLO - Il disastro di Joplin",
      "dur": 1197,
-     "date": null
+     "date": "2026-12-15T17:00:37+00:00"
     },
     {
      "id": "HkOHrgm-Sto",
-     "title": "LIKE 30 ATOMIC BOMBS exploded OVER RUSSIA: It came from space",
+     "title": "COME 30 BOMBE ATOMICHE esplose SOPRA LA RUSSIA: Veniva dallo spazio",
      "dur": 720,
-     "date": null
+     "date": "2026-12-11T19:00:21+00:00"
     },
     {
      "id": "ZW6njHCVXCI",
-     "title": "He lived in Chernobyl for radiation treatment - today he is a ruthless sniper - Mykola Voronin",
+     "title": "Viveva a CHERNOBYL per farsi curare dalle RADIAZIONI - OGGI è uno SPIETATO CECCHINO - Mykola Voronin",
      "dur": 1689,
-     "date": null
+     "date": "2026-12-04T17:00:13+00:00"
     },
     {
      "id": "yXJV7TKXbPM",
-     "title": "Burning $2 Trillion for a CHINESE SPY LOVER - The Scandal and History of NVIDIA",
+     "title": "Bruciare 2.000 miliardi per UN’AMANTE SPIA CINESE - Lo scandalo e la storia di NVIDIA",
      "dur": 1643,
-     "date": null
+     "date": "2026-11-24T17:43:52+00:00"
     },
     {
      "id": "J7ltqjv8vNQ",
-     "title": "THE CASE THAT SHOCKED THE WORLD - Lindsay Clancy - GUILTY or INSANE?",
+     "title": "IL CASO che HA SCONVOLTO IL MONDO - Lindsay Clancy - COLPEVOLE o INFERMA?",
      "dur": 1545,
-     "date": null
+     "date": "2026-11-18T17:04:07+00:00"
     },
     {
      "id": "ITCr4ecdzBQ",
-     "title": "1 million people GET SICK from PLAYING GTA6",
+     "title": "1 milione di persone MALATE per GIOCARE a GTA6",
      "dur": 1773,
-     "date": null
+     "date": "2026-11-12T17:49:58+00:00"
     }
    ]
   },
@@ -1527,6 +1527,12 @@
    "id": "UChkzwqfPPTPnuSef26idqcg",
    "videos": [
     {
+     "id": "J_H6c0z89u4",
+     "title": "STA PER SUCCEDERE QUALCOSA DI GROSSO !🚨",
+     "dur": 383,
+     "date": "2026-12-17T12:22:55+00:00"
+    },
+    {
      "id": "qqE6lSVFE1Y",
      "title": "SI CONTINUA A SCENDERE!! 🚨☠️😱",
      "dur": 494,
@@ -1555,12 +1561,6 @@
      "title": "🚨☠️😱QUANTUM FUD COLPISCE ANCORA🚨☠️😱",
      "dur": 501,
      "date": "2026-12-04T14:03:18+00:00"
-    },
-    {
-     "id": "fdETnvZCPTU",
-     "title": "🚨☠️😱ATTENZIONE! VI STO AVVISANDO ADESSO🚨☠️😱",
-     "dur": 395,
-     "date": "2026-11-26T17:01:25+00:00"
     }
    ]
   },
@@ -1568,6 +1568,12 @@
    "name": "Marco Casario",
    "id": "UCZp2KqGRkO1goEAaxX5Huyg",
    "videos": [
+    {
+     "id": "2cPph2dl8EU",
+     "title": "5 cose che non ti servono per far crescere i tuoi soldi",
+     "dur": 795,
+     "date": "2026-12-17T11:03:56+00:00"
+    },
     {
      "id": "vl2CioMiQqE",
      "title": "Quanto guadagni in Italia rispetto agli altri: conta la città, non la cifra",
@@ -1597,12 +1603,6 @@
      "title": "A 40/50 anni non è TARDI per investire: evita 3 errori",
      "dur": 888,
      "date": "2026-11-30T11:00:53+00:00"
-    },
-    {
-     "id": "U6R0PXaN14Q",
-     "title": "L'Oro Crolla e non Protegge: le Banche Centrali comprano ma non copiarle",
-     "dur": 782,
-     "date": "2026-11-25T11:01:52+00:00"
     }
    ]
   },
@@ -1614,37 +1614,37 @@
      "id": "cI7BZOVGqvw",
      "title": "My final Warning to all investors‼️",
      "dur": 2964,
-     "date": null
+     "date": "2026-12-17T01:57:11+00:00"
     },
     {
      "id": "QQhay_ggfAw",
      "title": "New millionaires will be minted‼️",
      "dur": 2385,
-     "date": null
+     "date": "2026-12-15T00:19:08+00:00"
     },
     {
      "id": "rJ3jb_sdcow",
      "title": "Everything just changed for Stocks‼️",
      "dur": 2949,
-     "date": null
+     "date": "2026-12-10T01:16:40+00:00"
     },
     {
      "id": "P0Rv65QwVGk",
      "title": "They are Panic Selling at any price‼️",
      "dur": 2848,
-     "date": null
+     "date": "2026-12-08T00:37:59+00:00"
     },
     {
      "id": "mLZE5F2J6vc",
      "title": "This 1 Stock is BOOMING‼️",
      "dur": 2371,
-     "date": null
+     "date": "2026-12-04T01:15:46+00:00"
     },
     {
      "id": "kZh7f6fmfN0",
      "title": "Millions will be Made‼️",
      "dur": 3208,
-     "date": null
+     "date": "2026-12-02T01:59:33+00:00"
     }
    ]
   },
@@ -1654,39 +1654,39 @@
    "videos": [
     {
      "id": "8qCBLQASVmg",
-     "title": "Did AI Kill Bitcoin? What Happened? We Are EUROPEAN CHAMPIONS👑👑👑👑👑",
+     "title": "L'Ai ha Ucciso Bitcoin? Cos'è successo? Siamo CAMPIONI D'EUROPA👑👑👑👑👑",
      "dur": 1959,
-     "date": null
+     "date": "2026-12-07T08:49:55+00:00"
     },
     {
      "id": "DLhGtqbtHLQ",
-     "title": "⚠️ Bitcoin bounce! Watch out for $63,000! 🚨 Final day of the EUSOT Trading COMPETITION 👑👑👑👑💵",
+     "title": "⚠️ Rimbalzo Bitcoin ! Attenzione a $63000! 🚨 Ultimo giorno della GARA Trading EUSOT 👑👑👑👑💵",
      "dur": 1009,
-     "date": null
+     "date": "2026-12-01T10:00:24+00:00"
     },
     {
      "id": "lDtqjvqLhF0",
-     "title": "⚠️New Bitcoin Lows, What Now? Everything on the Nvidia Crash!🚨🐻☠️",
+     "title": "⚠️Nuovi Minimi per Bitcoin e adesso? Tutto sul crollo di Nvidia!🚨🐻☠️",
      "dur": 1278,
-     "date": null
+     "date": "2026-11-22T15:26:24+00:00"
     },
     {
      "id": "-dK3WkMcu3c",
-     "title": "BITCOIN crashing because of Anthropic?? IPO tomorrow ⚠️💵👑",
+     "title": "BITCOIN crolla per colpa di Anthropic?? IPO domani ⚠️💵👑",
      "dur": 789,
-     "date": null
+     "date": "2026-11-18T16:44:56+00:00"
     },
     {
      "id": "isdRaaP_lvs",
-     "title": "🚨Where to look for a BITCOIN bounce after weeks of crashes???? Flash Technical Analysis",
+     "title": "🚨Dove cercare un rimbalzo su BITCOIN dopo settimane di crolli????Analisi Tecnica Flash",
      "dur": 501,
-     "date": null
+     "date": "2026-11-16T09:20:44+00:00"
     },
     {
      "id": "91mSTeKlhng",
-     "title": "🚨Bitcoin Crash but a Great Surprise Arrives!!! Flash Technical Analysis",
+     "title": "🚨Bitcoin che Crollo ma arriva un ottimo supporto!!! Analisi Tecnica Flash",
      "dur": 680,
-     "date": null
+     "date": "2026-11-13T14:50:15+00:00"
     }
    ]
   },
@@ -1822,39 +1822,39 @@
    "videos": [
     {
      "id": "Hs9pXtXYvVs",
-     "title": "Claude Just Launched Apps (HUGE Update)",
+     "title": "Claude ha appena lanciato le App (Aggiornamento ENORME)",
      "dur": 717,
-     "date": null
+     "date": "2026-12-04T15:45:15+00:00"
     },
     {
      "id": "UMVjTVtkl9s",
-     "title": "OpenAI Just Launched GPT-6.2 Astra. Is Claude Still the Best?",
+     "title": "OpenAI Ha Appena Lanciato GPT-6.2 Astra. Claude È Ancora il Migliore?",
      "dur": 1311,
-     "date": null
+     "date": "2026-11-26T15:45:26+00:00"
     },
     {
      "id": "PwbKJ5GNfAI",
-     "title": "I Gave Claude Its Own Computer (Now It Works 24/7)",
+     "title": "Crea il Tuo Primo Dipendente AI che lavora 24/7 (in 11 minuti)",
      "dur": 674,
-     "date": null
+     "date": "2026-11-23T16:00:31+00:00"
     },
     {
      "id": "mXERmcZRpIo",
-     "title": "Claude Just Launched Its Own OFFICE (Learn 99% in 16 Minutes)",
+     "title": "Claude Ha Appena Lanciato 3 Novità Che Cambiano TUTTO",
      "dur": 989,
-     "date": null
+     "date": "2026-11-20T15:35:47+00:00"
     },
     {
      "id": "Eo_PEASTc60",
-     "title": "Fable 5.2 at every level of effort",
+     "title": "Ho Fatto Costruire a Fable 5.2 lo stesso Gioco a ogni Livello di Effort",
      "dur": 774,
-     "date": null
+     "date": "2026-11-13T15:30:20+00:00"
     },
     {
      "id": "4USpQN7RKNA",
-     "title": "I Tested Fable 5.2 Against Opus 5.5 in 6 Real-World Use Cases",
+     "title": "Ho testato Fable 5.2 contro Opus 5.5 su 6 casi d'uso reali",
      "dur": 1106,
-     "date": null
+     "date": "2026-11-10T17:23:11+00:00"
     }
    ]
   },
@@ -1948,39 +1948,39 @@
    "videos": [
     {
      "id": "tdXLiHho8Ro",
-     "title": "My plane crashed (31 times)",
+     "title": "Il mio aereo è precipitato (31 volte)",
      "dur": 1555,
-     "date": null
+     "date": "2026-12-07T14:35:27+00:00"
     },
     {
      "id": "b6gWqH1Pcho",
-     "title": "The Art of Simulating a Universe",
+     "title": "L'arte di simulare un universo",
      "dur": 1923,
-     "date": null
+     "date": "2026-11-30T13:00:06+00:00"
     },
     {
      "id": "-gT6AMgCgsc",
-     "title": "They’re cute until they get hungry",
+     "title": "Sono carini finché non hanno fame",
      "dur": 2133,
-     "date": null
+     "date": "2026-11-23T13:13:35+00:00"
     },
     {
      "id": "AzUKHG3vrFw",
-     "title": "The dark price of steel",
+     "title": "Il prezzo oscuro dell'acciaio",
      "dur": 3346,
-     "date": null
+     "date": "2026-11-16T14:19:03+00:00"
     },
     {
      "id": "vtxbpmVUAvE",
-     "title": "The Echo of the Primordial Universe: Big Bang Residues Permeating the Cosmos",
+     "title": "L’eco dell’universo primordiale - i residui del Big Bang che permeano il cosmo",
      "dur": 2481,
-     "date": null
+     "date": "2026-11-09T13:00:29+00:00"
     },
     {
      "id": "B7DcwWsK-D4",
-     "title": "If you're thalassophobic, this video is not for you",
+     "title": "Se sei talassofobico questo video non fa per te",
      "dur": 2085,
-     "date": null
+     "date": "2026-11-02T13:00:19+00:00"
     }
    ]
   },
@@ -2031,40 +2031,40 @@
    "id": "UCY3TW6Oj67m6su5oiE80LwA",
    "videos": [
     {
+     "id": "FVj-99h9aeA",
+     "title": "L’IA può violare la crittografia? Non è solo un problema di Bitcoin",
+     "dur": 854,
+     "date": "2026-12-17T13:06:20+00:00"
+    },
+    {
      "id": "KMwkLEW5-3g",
-     "title": "Does AI threaten BITCOIN even without Quantum Computers? 🚨 CryptoMonday NEWS w50/'26",
+     "title": "L’IA minaccia BITCOIN anche senza Computer Quantistici? 🚨 CryptoMonday NEWS w50/'26",
      "dur": 2176,
-     "date": null
+     "date": "2026-12-14T11:51:53+00:00"
     },
     {
      "id": "4dHGMGJ3yRk",
-     "title": "I gave 100 USDC to a sub-account, NOT the Keys to an AI",
+     "title": "Ho dato 100 USDC a un sub-account, NON le Chiavi a un AI",
      "dur": 1590,
-     "date": null
+     "date": "2026-12-11T12:00:25+00:00"
     },
     {
      "id": "X7wppwYTocI",
-     "title": "The Worst-Case Scenario for Bitcoin and Crypto with Quantum Computers",
+     "title": "Il Caso Peggiore per Bitcoin e Crypto con il Quantum Computer",
      "dur": 709,
-     "date": null
+     "date": "2026-12-10T12:00:07+00:00"
     },
     {
      "id": "arIHCEqZzYE",
      "title": "Human vs AI",
      "dur": 277,
-     "date": null
+     "date": "2026-12-08T18:00:07+00:00"
     },
     {
      "id": "dfW85gxQkrM",
-     "title": "NEVER-BEFORE-SEEN FEAR in Bitcoin and Crypto 🚨 CryptoMonday NEWS w49/'26",
+     "title": "PAURA MAI vista prima su Bitcoin e Crypto 🚨 CryptoMonday NEWS w49/'26",
      "dur": 2259,
-     "date": null
-    },
-    {
-     "id": "OksjYm6g7fQ",
-     "title": "Shadows over Bitcoin",
-     "dur": 1164,
-     "date": null
+     "date": "2026-12-07T12:11:29+00:00"
     }
    ]
   },
@@ -2115,40 +2115,40 @@
    "id": "UCqeIh2DOh4w4iXAGPFtb2Jw",
    "videos": [
     {
+     "id": "-DSRHSuoeLw",
+     "title": "HEGEL HA CREATO UNA DESTRA E UNA SINISTRA",
+     "dur": 0,
+     "date": "2026-12-17T10:44:07+00:00"
+    },
+    {
      "id": "NbttSfx_5rM",
-     "title": "v4g edit 12/11/2026",
+     "title": "Giulia Innocenzi: Cosa c'è dietro al tuo piatto?",
      "dur": 1553,
-     "date": null
+     "date": "2026-12-13T19:30:07+00:00"
     },
     {
      "id": "UFMNrdZ7i28",
-     "title": "Dario Fabbri: The Deluge After the End of the USA",
+     "title": "Dario Fabbri: Il diluvio dopo la fine degli USA",
      "dur": 5442,
-     "date": null
+     "date": "2026-11-29T20:39:43+00:00"
     },
     {
      "id": "04ox8vJ5pyM",
-     "title": "Dario Fabbri: The New World Order in 6 Maps",
+     "title": "Dario Fabbri: il Nuovo Ordine mondiale in 6 Mappe",
      "dur": 4961,
-     "date": null
+     "date": "2026-10-25T18:30:07+00:00"
     },
     {
      "id": "VIUDsHuX07A",
-     "title": "Gratteri: The future of drug trafficking is already here",
+     "title": "Gratteri: Il futuro del narcotraffico è già qui",
      "dur": 3327,
-     "date": null
+     "date": "2026-10-04T18:30:11+00:00"
     },
     {
      "id": "uBQwSdRi95w",
-     "title": "Astrophysicist Explains the Fate of the Universe",
+     "title": "Astrofisico Spiega Il Destino dell'Universo",
      "dur": 5634,
-     "date": null
-    },
-    {
-     "id": "ZrZgAfXp6Tk",
-     "title": "Dario Fabbri: Without this, you can't understand nations",
-     "dur": 5321,
-     "date": null
+     "date": "2026-09-06T18:30:06+00:00"
     }
    ]
   },
