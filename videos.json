@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:03:29+00:00",
+ "updated": "2026-12-17T20:34:13+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -820,7 +820,7 @@
     },
     {
      "id": "EHHG9jVwc5E",
-     "title": "Tutto Quello Che Devi Sapere Per Aprire Una Catena Di Negozi",
+     "title": "Prima Di Aprire Un Locale Guarda Questo Video",
      "dur": 3564,
      "date": "2026-12-13T12:30:10+00:00"
     },
@@ -1191,6 +1191,12 @@
    "id": "UCVVX-7tHff75fRAEEEnZiAQ",
    "videos": [
     {
+     "id": "KXhQpuQssKQ",
+     "title": "ChatGPT Skydive Changes AI Trading Forever.. (full guide)",
+     "dur": 950,
+     "date": "2026-12-17T16:28:54+00:00"
+    },
+    {
      "id": "7Ha_xNbEljk",
      "title": "Claude’s New Feature Changes AI Trading Forever.. (full guide)",
      "dur": 977,
@@ -1219,12 +1225,6 @@
      "title": "I Turned Claude Into a 24/7 Stock Trader (made $7,762)",
      "dur": 1099,
      "date": "2026-11-16T21:17:45+00:00"
-    },
-    {
-     "id": "3_DL87Mf4Gs",
-     "title": "I Built an INSANE Fable 5.2 Trading Bot That Made $89,117 (Full Guide)",
-     "dur": 792,
-     "date": "2026-11-14T19:21:48+00:00"
     }
    ]
   },
@@ -1275,6 +1275,12 @@
    "id": "UC9X2f4pVXSNzsJ2c6ZQVqBQ",
    "videos": [
     {
+     "id": "vx4Gz-ReCBM",
+     "title": "BITCOIN: UN COMPUTER QUANTISTICO PUÒ RUBARTI TUTTO? ECCO COME PROTEGGERSI",
+     "dur": 1559,
+     "date": "2026-12-17T17:30:39+00:00"
+    },
+    {
      "id": "LeQwtSvj620",
      "title": "BINANCE CHIUDE IN ITALIA IL 31 DICEMBRE: ULTIMA CHIAMATA PER PRELEVARE!",
      "dur": 906,
@@ -1303,12 +1309,6 @@
      "title": "PERCHÈ BITCOIN E CRYPTO CONTINUANO A CROLLARE? (DOBBIAMO PARLARE...)",
      "dur": 1476,
      "date": "2026-11-15T14:33:24+00:00"
-    },
-    {
-     "id": "Evdnybw0s8I",
-     "title": "IPO ANTHROPIC: tutto quello che devi sapere PRIMA del debutto",
-     "dur": 1661,
-     "date": "2026-11-12T17:30:39+00:00"
     }
    ]
   },
@@ -1485,6 +1485,12 @@
    "id": "UCw6ekhAtFahKr7gImCIoYwg",
    "videos": [
     {
+     "id": "bYqwDH6kvfc",
+     "title": "QUESTA IA DEFINITIVA SA PROGETTARE QUALSIASI COSA.",
+     "dur": 1463,
+     "date": "2026-12-17T16:00:34+00:00"
+    },
+    {
      "id": "cV_OwSmKz60",
      "title": "ODIO L'INTELLIGENZA ARTIFICIALE 🤬",
      "dur": 911,
@@ -1513,12 +1519,6 @@
      "title": "QUESTA cambia COMPLETAMENTE la stampa a resina 🤯",
      "dur": 2667,
      "date": "2026-11-24T16:00:26+00:00"
-    },
-    {
-     "id": "3Hf4o-lEttU",
-     "title": "QUESTO DRONE NON SI RICARICA MAI 🤯 - DJI Dock 4",
-     "dur": 911,
-     "date": "2026-11-21T16:00:33+00:00"
     }
    ]
   },
@@ -1779,6 +1779,12 @@
    "id": "UC8oBIE88TrCD1b-gnVqXzgw",
    "videos": [
     {
+     "id": "2JiSMNYPESc",
+     "title": "Perché TUTTI Stanno Scaricando Meta Muse (ed È Gratis)?",
+     "dur": 1367,
+     "date": "2026-12-17T16:30:17+00:00"
+    },
+    {
      "id": "pwy8xzJp5WA",
      "title": "Anthropic Ha RIVELATO Cosa Usa al Posto degli Agenti AI (Guida Completa)",
      "dur": 1087,
@@ -1807,12 +1813,6 @@
      "title": "Come Usare Claude Così Bene che Sembra di BARARE (Senza Programmare)",
      "dur": 1080,
      "date": "2026-11-30T16:30:15+00:00"
-    },
-    {
-     "id": "Oh150KLDpbI",
-     "title": "Claude Code: Il Tuo Primo Agente AI che Lavora Mentre DORMI (Senza Codice)",
-     "dur": 968,
-     "date": "2026-11-29T16:30:18+00:00"
     }
    ]
   },
