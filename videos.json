@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:12:58+00:00",
+ "updated": "2026-12-18T14:59:29+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -771,6 +771,12 @@
    "id": "UCRCWJCFoZUvkkWzIqzfBy6g",
    "videos": [
     {
+     "id": "kVZygjFFTv0",
+     "title": "Robot umanoidi prodotti in serie. Ma a chi servono davvero?",
+     "dur": 964,
+     "date": "2026-12-18T11:13:53+00:00"
+    },
+    {
      "id": "ziT2dhyhldg",
      "title": "Perché l’Europa vuole leggere le nostre chat",
      "dur": 1478,
@@ -799,12 +805,6 @@
      "title": "Lo Yemen che i telegiornali non raccontano",
      "dur": 2844,
      "date": "2026-11-27T11:33:01+00:00"
-    },
-    {
-     "id": "mhJ-F4PmUA0",
-     "title": "Se si blocca Bologna, si blocca l’Italia. Ecco perché",
-     "dur": 1016,
-     "date": "2026-11-23T11:35:37+00:00"
     }
    ]
   },
@@ -897,6 +897,12 @@
    "id": "UCrebGs3b-Z7JLKQM2YOpUKA",
    "videos": [
     {
+     "id": "nmsBT_Mzttc",
+     "title": "Agenti vocali AI: come funzionano e dove servono [Fausto Pagliara]",
+     "dur": 3491,
+     "date": "2026-12-18T07:00:05+00:00"
+    },
+    {
      "id": "XmVKFX5oT_s",
      "title": "GPT 6.3 Astra fa delle cose INCREDIBILI",
      "dur": 493,
@@ -925,12 +931,6 @@
      "title": "Se usi l'AI come scorciatoia, pagherai il prezzo [Vincenzo Cosenza]",
      "dur": 3609,
      "date": "2026-12-11T07:00:33+00:00"
-    },
-    {
-     "id": "xKS30TCLu1s",
-     "title": "Nano Banana 3 è ASSURDO [demo completa]",
-     "dur": 1100,
-     "date": "2026-12-10T07:00:39+00:00"
     }
    ]
   },
@@ -1150,7 +1150,7 @@
    "videos": [
     {
      "id": "accHLMZTvZw",
-     "title": "I Tested ChatGPT Skydive on 7 Real Use Cases. I'm Speechless.",
+     "title": "ChatGPT Skydive Has Completely Changed How I Use AI (7 Examples)",
      "dur": 867,
      "date": "2026-12-15T16:48:09+00:00"
     },
@@ -1192,7 +1192,7 @@
    "videos": [
     {
      "id": "KXhQpuQssKQ",
-     "title": "ChatGPT Skydive Changes AI Trading Forever.. (full guide)",
+     "title": "ChatGPT Skydive Just Killed Manual Trading (full guide)",
      "dur": 950,
      "date": "2026-12-17T16:28:54+00:00"
     },
@@ -1317,6 +1317,12 @@
    "id": "UC4yFUEcq0SGs3_BHxF9q5Ww",
    "videos": [
     {
+     "id": "T7ZwPRrIDas",
+     "title": "Clone Your Own Voice in 9 Minutes (Step-by-Step)",
+     "dur": 540,
+     "date": "2026-12-18T14:30:23+00:00"
+    },
+    {
      "id": "tM1GcjPi72o",
      "title": "I Tested Muse Video 2.0 so You Don't Have to...",
      "dur": 609,
@@ -1345,12 +1351,6 @@
      "title": "I Tested Nano Banana 3 so You Don't Have to...",
      "dur": 523,
      "date": "2026-12-09T17:35:14+00:00"
-    },
-    {
-     "id": "fzHMuWwAFuc",
-     "title": "I Tried Happy Wan so You Don't Have to...",
-     "dur": 850,
-     "date": "2026-12-07T23:26:13+00:00"
     }
    ]
   },
@@ -1863,6 +1863,12 @@
    "id": "UCngfIs8G9JHVTeyXPEyb_tQ",
    "videos": [
     {
+     "id": "hB_lsr4P95k",
+     "title": "Il Rischio è nel Debito non nei Prezzi: il caso Oracle e Nvidia",
+     "dur": 2359,
+     "date": "2026-12-18T14:24:10+00:00"
+    },
+    {
      "id": "pTYsbmDMtgk",
      "title": "Il Rischio è nel Debito non nei Prezzi: il caso Oracle e Nvidia",
      "dur": 2535,
@@ -1891,12 +1897,6 @@
      "title": "Perché il tuo PAC non fa il 7% ogni anno: l'errore sull'Interesse Composto",
      "dur": 2627,
      "date": "2026-12-07T14:02:55+00:00"
-    },
-    {
-     "id": "WclvRCsBSl8",
-     "title": "Volatilità: la tassa che paghi senza saperlo (e come ridurla)",
-     "dur": 2722,
-     "date": "2026-12-04T14:35:39+00:00"
     }
    ]
   },
