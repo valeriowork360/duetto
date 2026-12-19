@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:30:34+00:00",
+ "updated": "2026-12-19T05:02:36+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -981,6 +981,12 @@
    "id": "UCvza9EqE6pp2_4iDE-buscg",
    "videos": [
     {
+     "id": "xEtSVVABC3s",
+     "title": "Your House Is Making You POORER",
+     "dur": 685,
+     "date": "2026-12-19T01:00:37+00:00"
+    },
+    {
      "id": "hFN74mgib5A",
      "title": "More Australians Are Being FORCED To Sell Their Homes",
      "dur": 953,
@@ -1009,12 +1015,6 @@
      "title": "You Are Paying Australias New Property Tax (here's how you don't)",
      "dur": 723,
      "date": "2026-11-18T21:00:20+00:00"
-    },
-    {
-     "id": "-PL3sOJhmv4",
-     "title": "Fire Sales Are On The Rise: The Australian Housing Market Is Collapsing",
-     "dur": 725,
-     "date": "2026-11-17T21:00:31+00:00"
     }
    ]
   },
@@ -1402,7 +1402,7 @@
    "videos": [
     {
      "id": "BQys6PB2bJc",
-     "title": "Come MARVEL ha rotto tutti i RECORD con AVENGERS",
+     "title": "Come MARVEL è diventata dipendente da AVENGERS",
      "dur": 1741,
      "date": "2026-12-18T17:00:09+00:00"
     },
@@ -1695,6 +1695,12 @@
    "id": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "videos": [
     {
+     "id": "d-M1mV0rUmc",
+     "title": "Grok Bot is scary good at marketing",
+     "dur": 2643,
+     "date": "2026-12-18T22:35:32+00:00"
+    },
+    {
      "id": "14dHmsTnBpk",
      "title": "Self-Running AI Businesses Are Here with Grok Bot",
      "dur": 1978,
@@ -1702,7 +1708,7 @@
     },
     {
      "id": "7H-_TUMqiQA",
-     "title": "14 Days of Skydive in 18 Minutes (VERDICT)",
+     "title": "ChatGPT Skydive is Crazy",
      "dur": 1080,
      "date": "2026-12-16T01:00:13+00:00"
     },
@@ -1723,12 +1729,6 @@
      "title": "Build a 1-Person Business with AI Agents",
      "dur": 2397,
      "date": "2026-12-09T20:30:09+00:00"
-    },
-    {
-     "id": "_EoL9DN3Bx8",
-     "title": "How to go viral (without getting lucky)",
-     "dur": 2899,
-     "date": "2026-12-07T17:00:03+00:00"
     }
    ]
   },
