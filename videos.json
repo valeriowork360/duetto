@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:46:30+00:00",
+ "updated": "2026-12-23T21:19:39+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -772,7 +772,7 @@
    "videos": [
     {
      "id": "wwWK7gMPSYA",
-     "title": "La storia del Natale: da Cristo al capitalismo",
+     "title": "Da quando festeggiamo il Natale così?",
      "dur": 1355,
      "date": "2026-12-23T11:21:43+00:00"
     },
@@ -1359,6 +1359,12 @@
    "id": "UC0zbDQUYqdac-UPHPTTIjwQ",
    "videos": [
     {
+     "id": "Pbr4NJ8isEE",
+     "title": "La GIGANTESCA CRISI che rischia di CAMBIARE l'ITALIA per SEMPRE",
+     "dur": 1439,
+     "date": "2026-12-23T17:00:53+00:00"
+    },
+    {
      "id": "rKnB6dDbl_4",
      "title": "STELLANTIS è in GINOCCHIO: quanto è GRAVE la SITUAZIONE?",
      "dur": 1221,
@@ -1387,12 +1393,6 @@
      "title": "La GIGANTESCA TRAPPOLA che può far SCOPPIARE la BOLLA dell'AI?",
      "dur": 1052,
      "date": "2026-11-26T17:54:50+00:00"
-    },
-    {
-     "id": "rPp0Y362ylI",
-     "title": "RYANAIR sta preparando un AUMENTO dei PREZZI SENZA PRECEDENTI?",
-     "dur": 1333,
-     "date": "2026-11-19T17:08:34+00:00"
     }
    ]
   },
@@ -1695,6 +1695,12 @@
    "id": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "videos": [
     {
+     "id": "UWYktifEeEc",
+     "title": "Get dangerously good at AI Agents in 2027",
+     "dur": 3198,
+     "date": "2026-12-23T21:00:07+00:00"
+    },
+    {
      "id": "JUw0z5xuh14",
      "title": "GitHub: The Free App Store for Your AI Agents",
      "dur": 2160,
@@ -1723,12 +1729,6 @@
      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
      "dur": 4216,
      "date": "2026-12-14T18:30:27+00:00"
-    },
-    {
-     "id": "Y5j_E1g_5r8",
-     "title": "GPT-6.3 Astra is Unbelievable",
-     "dur": 1467,
-     "date": "2026-12-12T04:20:30+00:00"
     }
    ]
   },
@@ -1736,6 +1736,12 @@
    "name": "Mauro Caimi - Trading On",
    "id": "UCkkP8HpQG0LuMzGUMJzLEMw",
    "videos": [
+    {
+     "id": "AhCCZFXXp1U",
+     "title": "Bitcoin pompato da una news: il caso Anthropic",
+     "dur": 941,
+     "date": "2026-12-23T17:00:17+00:00"
+    },
     {
      "id": "7tjLoDFf8ro",
      "title": "Bitcoin a Natale: rally o crash? I dati di 12 anni",
@@ -1765,12 +1771,6 @@
      "title": "Bitcoin vs Wall Street: il grafico che decide il bear market",
      "dur": 772,
      "date": "2026-12-11T18:23:58+00:00"
-    },
-    {
-     "id": "utL4pPZosu0",
-     "title": "Bitcoin: l'unica grande chance dopo il crollo",
-     "dur": 976,
-     "date": "2026-12-09T17:00:12+00:00"
     }
    ]
   },
@@ -1778,6 +1778,12 @@
    "name": "GabrySolution",
    "id": "UC8oBIE88TrCD1b-gnVqXzgw",
    "videos": [
+    {
+     "id": "dgFXhmj5RYQ",
+     "title": "24 Superpoteri di ChatGPT che il 99% NON Conosce (Quasi Tutti Gratis)",
+     "dur": 1309,
+     "date": "2026-12-23T16:30:07+00:00"
+    },
     {
      "id": "3NICo_VCAQg",
      "title": "Nano Banana 3 È Arrivato ed È GRATIS (L'ho Messo alla Prova)",
@@ -1807,12 +1813,6 @@
      "title": "ChatGPT Dots: 6 Livelli per Padroneggiarlo in 15 Minuti",
      "dur": 908,
      "date": "2026-12-10T16:30:18+00:00"
-    },
-    {
-     "id": "UVZizvJtB1A",
-     "title": "Hai un'AI Gratis e SENZA Internet in Tasca (e Non Lo Sai)",
-     "dur": 1010,
-     "date": "2026-12-07T16:30:26+00:00"
     }
    ]
   },
@@ -2073,6 +2073,12 @@
    "id": "UCbMlkb79E12CwveGAtdFj-A",
    "videos": [
     {
+     "id": "ljwGR1cvn_g",
+     "title": "L'Intelligenza Artificiale è MOLTO più avanti di quanto pensi",
+     "dur": 2147,
+     "date": "2026-12-23T17:37:27+00:00"
+    },
+    {
      "id": "CCqdUz4Ioow",
      "title": "Il JARVIS di OpenAI è già stato ricreato Open Source ( ti spiego come )",
      "dur": 1748,
@@ -2101,12 +2107,6 @@
      "title": "Ho scaricato Qwen 4 35B. Guarda cosa ci ho costruito sul mio PC",
      "dur": 1551,
      "date": "2026-12-07T17:48:29+00:00"
-    },
-    {
-     "id": "lM-fTmwAf-E",
-     "title": "L’IA ha davvero rotto la crittografia? L’ho chiesto al crittografo più forte che conosco",
-     "dur": 4841,
-     "date": "2026-12-06T16:07:15+00:00"
     }
    ]
   },
