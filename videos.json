@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:41:00+00:00",
+ "updated": "2026-12-24T21:17:35+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -1107,6 +1107,12 @@
    "id": "UClgJyzwGs-GyaNxUHcLZrkg",
    "videos": [
     {
+     "id": "v0T1w5TtDo8",
+     "title": "🎄 Christmas Alpha: The Biggest Trades to Watch in 2027 🚀",
+     "dur": 556,
+     "date": "2026-12-24T20:00:15+00:00"
+    },
+    {
      "id": "d-A-5c1XdjU",
      "title": "Part 2 (our thoughts): Tesla AGM Live + SpaceX Merger Scenarios 📈",
      "dur": 2139,
@@ -1135,12 +1141,6 @@
      "title": "FULL VERSION: Bitcoin Flashes End of Bear  ETF Inflows Return & Mixed CAGRs out to 2045",
      "dur": 1160,
      "date": "2026-07-20T20:48:22+00:00"
-    },
-    {
-     "id": "QGcKwCOqeXA",
-     "title": "🏖️ The IA Retirement Model: How Much You Need & When You Can Finally Retire",
-     "dur": 381,
-     "date": "2026-03-04T19:15:06+00:00"
     }
    ]
   },
@@ -1696,7 +1696,7 @@
    "videos": [
     {
      "id": "UWYktifEeEc",
-     "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+     "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
      "dur": 3198,
      "date": "2026-12-23T21:00:07+00:00"
     },
