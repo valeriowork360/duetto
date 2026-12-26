@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:53:38+00:00",
+ "updated": "2026-12-26T20:07:09+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -1149,6 +1149,12 @@
    "id": "UC-PQKtrPhk3JXyjUleBLgQQ",
    "videos": [
     {
+     "id": "_TGVbDuxd6M",
+     "title": "Claude’s Creator Just Changed How He Uses AI (Full 2027 Setup)",
+     "dur": 1041,
+     "date": "2026-12-26T15:20:31+00:00"
+    },
+    {
      "id": "uAto35Ck5m8",
      "title": "I Tested Opus 5.6 vs Astra 6.3. What The F*ck??",
      "dur": 928,
@@ -1177,12 +1183,6 @@
      "title": "7 Boring GitHub Repos That Will Print $$$ In 2027 (free)",
      "dur": 1275,
      "date": "2026-12-14T15:53:46+00:00"
-    },
-    {
-     "id": "NeomX-q4XuE",
-     "title": "GPT-6.3 Astra Just Made Claude 10x Better (full setup)",
-     "dur": 936,
-     "date": "2026-12-12T12:45:33+00:00"
     }
    ]
   },
@@ -1485,6 +1485,12 @@
    "id": "UCw6ekhAtFahKr7gImCIoYwg",
    "videos": [
     {
+     "id": "LoLGjQuatI0",
+     "title": "LA MIA NUOVA STAMPANTE PREFERITA. NON LA SUA 😤  Bambu Lab P3C",
+     "dur": 1668,
+     "date": "2026-12-26T16:06:00+00:00"
+    },
+    {
      "id": "-bu76CYHVrg",
      "title": "la STAMPA 3D sta CAMBIANDO PER SEMPRE...",
      "dur": 2322,
@@ -1513,12 +1519,6 @@
      "title": "SEMBRANO FINTE MA LE HO SCATTATE IO 🤯 Seestar S50 Pro",
      "dur": 1424,
      "date": "2026-12-09T16:15:00+00:00"
-    },
-    {
-     "id": "9Z01nNnmsA8",
-     "title": "HO PROVATO L'AUTOPILOT DI TESLA NEL SUD ITALIA 🤯 ecco com'è andata",
-     "dur": 1222,
-     "date": "2026-12-03T16:01:37+00:00"
     }
    ]
   },
@@ -1821,6 +1821,12 @@
    "id": "UCdCpMFAeBo7nf-tmiVvQrJg",
    "videos": [
     {
+     "id": "Ov0HdWpQ2Pg",
+     "title": "Sta Succedendo Qualcosa di Strano a Chi Lavora con l'AI",
+     "dur": 514,
+     "date": "2026-12-26T15:45:36+00:00"
+    },
+    {
      "id": "fnvom6983Ck",
      "title": "Anthropic Ha Appena Lanciato Claude VOCE 2.0 (GRANDE AGGIORNAMENTO)",
      "dur": 792,
@@ -1849,12 +1855,6 @@
      "title": "Claude Ha Appena Lanciato 3 Novità Che Cambiano TUTTO",
      "dur": 989,
      "date": "2026-11-20T15:35:47+00:00"
-    },
-    {
-     "id": "Eo_PEASTc60",
-     "title": "Ho Fatto Costruire a Fable 5.2 lo stesso Gioco a ogni Livello di Effort",
-     "dur": 774,
-     "date": "2026-11-13T15:30:20+00:00"
     }
    ]
   },
