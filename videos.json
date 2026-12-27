@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:37:34+00:00",
+ "updated": "2026-12-27T15:18:26+00:00",
  "playlists": [
   {
    "title": "Esercizi fissi",
@@ -813,6 +813,12 @@
    "id": "UCNg4RDHGls-HpbV10kWPlsw",
    "videos": [
     {
+     "id": "o7CEMhKPyuA",
+     "title": "Il Prossimo Padel Esiste Già E Nessuno Lo Sa Ancora",
+     "dur": 3143,
+     "date": "2026-12-27T11:30:30+00:00"
+    },
+    {
      "id": "XlSXxoNlkho",
      "title": "Nessuno Si Rende Conto Del Casino Che Sta Per Succedere",
      "dur": 752,
@@ -841,12 +847,6 @@
      "title": "Prima Di Aprire Un Locale Guarda Questo Video",
      "dur": 3564,
      "date": "2026-12-13T12:30:10+00:00"
-    },
-    {
-     "id": "pTvA4SqwQm0",
-     "title": "Essere Odiato Da Un Branco Di Idioti È Il Prezzo Da Pagare Per Non Essere Uno Di Loro",
-     "dur": 853,
-     "date": "2026-12-10T16:11:25+00:00"
     }
    ]
   },
@@ -1194,37 +1194,37 @@
      "id": "KXhQpuQssKQ",
      "title": "ChatGPT Skydive Just Killed Manual Trading (full guide)",
      "dur": 950,
-     "date": null
+     "date": "2026-12-17T16:28:54+00:00"
     },
     {
      "id": "7Ha_xNbEljk",
      "title": "Claude’s New Feature Changes AI Trading Forever.. (full guide)",
      "dur": 977,
-     "date": null
+     "date": "2026-12-05T16:55:53+00:00"
     },
     {
      "id": "PXFkyJP2xCc",
      "title": "7 Viral Claude Trading Repos I Can’t Live Without (full guide)",
      "dur": 1208,
-     "date": null
+     "date": "2026-11-30T15:36:11+00:00"
     },
     {
      "id": "qklXQosyZKI",
      "title": "I Did It! I Finally Found The #1 AI Trading Bot (we’re early)",
      "dur": 1228,
-     "date": null
+     "date": "2026-11-24T21:28:35+00:00"
     },
     {
      "id": "hKstXh-zT7c",
      "title": "Claude Tested 10,000 Trading Strategies (This Won)",
      "dur": 1128,
-     "date": null
+     "date": "2026-11-23T19:20:18+00:00"
     },
     {
      "id": "gQVup8_ZTUs",
      "title": "I Turned Claude Into a 24/7 Stock Trader (made $7,762)",
      "dur": 1099,
-     "date": null
+     "date": "2026-11-16T21:17:45+00:00"
     }
    ]
   },
@@ -1320,37 +1320,37 @@
      "id": "V9n407sIMts",
      "title": "Did this CHEAP Model Really Kill Seedance 2.6?! (Muse Video 2)",
      "dur": 546,
-     "date": null
+     "date": "2026-12-21T12:52:39+00:00"
     },
     {
      "id": "T7ZwPRrIDas",
      "title": "I Cloned My Voice with AI and It’s Kinda Scary",
      "dur": 540,
-     "date": null
+     "date": "2026-12-18T14:30:23+00:00"
     },
     {
      "id": "tM1GcjPi72o",
      "title": "Muse Video 2 is Massively Overhyped (REAL Test Results)",
      "dur": 609,
-     "date": null
+     "date": "2026-12-17T14:25:02+00:00"
     },
     {
      "id": "rE-nL5Txphg",
      "title": "Seedance Just Lost to a 3x CHEAPER Model (Happy Wan)",
      "dur": 814,
-     "date": null
+     "date": "2026-12-16T13:17:28+00:00"
     },
     {
      "id": "2szv8N1V6N4",
      "title": "How to Fix Sloppy Kling 4.5 Scenes with GPT Image 2.6",
      "dur": 442,
-     "date": null
+     "date": "2026-12-15T02:50:23+00:00"
     },
     {
      "id": "Hu6dMSoglMw",
-     "title": "Is Seedance Actually Still Worth it?",
+     "title": "I Made the Same Video with CHEAP and EXPENSIVE AI Models",
      "dur": 1037,
-     "date": null
+     "date": "2026-12-12T13:16:40+00:00"
     }
    ]
   },
@@ -1360,39 +1360,39 @@
    "videos": [
     {
      "id": "Pbr4NJ8isEE",
-     "title": "The GIGANTIC CRISIS that risks CHANGING ITALY FOREVER",
+     "title": "La GIGANTESCA CRISI che rischia di CAMBIARE l'ITALIA per SEMPRE",
      "dur": 1439,
-     "date": null
+     "date": "2026-12-23T17:00:53+00:00"
     },
     {
      "id": "rKnB6dDbl_4",
-     "title": "STELLANTIS is on its KNEES: how SERIOUS is the SITUATION?",
+     "title": "STELLANTIS è in GINOCCHIO: quanto è GRAVE la SITUAZIONE?",
      "dur": 1221,
-     "date": null
+     "date": "2026-12-21T17:24:47+00:00"
     },
     {
      "id": "7ATElxzDln8",
-     "title": "The REAL PROBLEM with CRYPTO isn't just the CRASH",
+     "title": "Il VERO PROBLEMA delle CRYPTO non è SOLTANTO il CROLLO",
      "dur": 521,
-     "date": null
+     "date": "2026-12-14T17:05:32+00:00"
     },
     {
      "id": "zoCHVi_-6bk",
-     "title": "Is Italy becoming a DATA CENTER PARADISE?",
+     "title": "L'ITALIA sta diventando il PARADISO dei DATA CENTER?",
      "dur": 934,
-     "date": null
+     "date": "2026-12-03T17:38:53+00:00"
     },
     {
      "id": "rnpLdtQVrxo",
-     "title": "The Gigantic Trap into which Germany fell",
+     "title": "La GIGANTESCA TRAPPOLA in cui è CADUTA la GERMANIA",
      "dur": 1061,
-     "date": null
+     "date": "2026-11-29T17:03:41+00:00"
     },
     {
      "id": "WZnRAiQ2nfw",
      "title": "La GIGANTESCA TRAPPOLA che può far SCOPPIARE la BOLLA dell'AI?",
      "dur": 1052,
-     "date": null
+     "date": "2026-11-26T17:54:50+00:00"
     }
    ]
   },
@@ -1402,39 +1402,39 @@
    "videos": [
     {
      "id": "S2-W7iqyVp4",
-     "title": "END of the PNRR: Will the Italian economy COLLAPSE?",
+     "title": "FINE del PNRR: L’economia italiana CROLLERÀ?",
      "dur": 1088,
-     "date": null
+     "date": "2026-12-25T17:00:26+00:00"
     },
     {
      "id": "BQys6PB2bJc",
-     "title": "How MARVEL became dependent on the AVENGERS",
+     "title": "Come MARVEL è diventata dipendente da AVENGERS",
      "dur": 1741,
-     "date": null
+     "date": "2026-12-18T17:00:09+00:00"
     },
     {
      "id": "ENOYHsFv4iE",
-     "title": "How the MORATTI family built the ITALIAN OIL empire",
+     "title": "Come i MORATTI hanno costruito l’impero del PETROLIO ITALIANO",
      "dur": 1432,
-     "date": null
+     "date": "2026-12-11T17:00:36+00:00"
     },
     {
      "id": "509bem1JgRE",
-     "title": "How SAN MARINO created a TAX HAVEN in the middle of ITALY",
+     "title": "Come SAN MARINO ha creato un PARADISO FISCALE in mezzo all’ITALIA",
      "dur": 974,
-     "date": null
+     "date": "2026-12-04T17:00:20+00:00"
     },
     {
      "id": "iYXVXZii8Xc",
-     "title": "WARREN BUFFETT dies at 96: how he became a BILLIONAIRE from NOTHING",
+     "title": "WARREN BUFFETT muore a 96 anni: come diventò MILIARDARIO dal NULLA",
      "dur": 752,
-     "date": null
+     "date": "2026-12-02T16:37:22+00:00"
     },
     {
      "id": "m5k17F3n7D0",
-     "title": "Why the UNITED STATES must PREVENT INTEL from FAILING",
+     "title": "Perché gli STATI UNITI devono IMPEDIRE il FALLIMENTO di INTEL",
      "dur": 1340,
-     "date": null
+     "date": "2026-11-27T17:00:23+00:00"
     }
    ]
   },
@@ -1488,37 +1488,37 @@
      "id": "LoLGjQuatI0",
      "title": "LA MIA NUOVA STAMPANTE PREFERITA. NON LA SUA 😤  Bambu Lab P3C",
      "dur": 1668,
-     "date": null
+     "date": "2026-12-26T16:06:00+00:00"
     },
     {
      "id": "-bu76CYHVrg",
      "title": "la STAMPA 3D sta CAMBIANDO PER SEMPRE...",
      "dur": 2322,
-     "date": null
+     "date": "2026-12-24T14:31:27+00:00"
     },
     {
      "id": "zHU7Y2SOkeI",
      "title": "LA STAMPA 3D CAMBIA PER SEMPRE - Bambu Lab P3C",
      "dur": 1173,
-     "date": null
+     "date": "2026-12-19T16:00:38+00:00"
     },
     {
      "id": "bYqwDH6kvfc",
      "title": "QUESTA IA DEFINITIVA SA PROGETTARE QUALSIASI COSA.",
      "dur": 1463,
-     "date": null
+     "date": "2026-12-17T16:00:34+00:00"
     },
     {
      "id": "cV_OwSmKz60",
      "title": "ODIO L'INTELLIGENZA ARTIFICIALE 🤬",
      "dur": 911,
-     "date": null
+     "date": "2026-12-13T16:00:12+00:00"
     },
     {
      "id": "lwSVkTCLgIM",
      "title": "SEMBRANO FINTE MA LE HO SCATTATE IO 🤯 Seestar S50 Pro",
      "dur": 1424,
-     "date": null
+     "date": "2026-12-09T16:15:00+00:00"
     }
    ]
   },
@@ -1570,39 +1570,39 @@
    "videos": [
     {
      "id": "wSrVwVAd0yM",
-     "title": "France Main Video",
+     "title": "I governi ti chiedono scorte per 72 ore: non è per la guerra",
      "dur": 732,
-     "date": null
+     "date": "2026-12-21T10:59:40+00:00"
     },
     {
      "id": "2cPph2dl8EU",
-     "title": "5 THINGS TO REMOVE 4K V1 voice sounds",
+     "title": "5 cose che non ti servono per far crescere i tuoi soldi",
      "dur": 795,
-     "date": null
+     "date": "2026-12-17T11:03:56+00:00"
     },
     {
      "id": "vl2CioMiQqE",
-     "title": "How much do you earn in Italy compared to others: the city matters, not the amount",
+     "title": "Quanto guadagni in Italia rispetto agli altri: conta la città, non la cifra",
      "dur": 815,
-     "date": null
+     "date": "2026-12-14T11:00:43+00:00"
     },
     {
      "id": "deh2cCTT27I",
-     "title": "The Best Savings Accounts Between 4.5% and 4%: Do Your Math Before Choosing",
+     "title": "I Migliori Conti Deposito tra il 4,5% e il 4%: fai bene i calcoli per sceglierlo",
      "dur": 1376,
-     "date": null
+     "date": "2026-12-10T10:30:06+00:00"
     },
     {
      "id": "WIJeW9naqHo",
-     "title": "Wall Street Open 23 Hours: Your Money Will Make Less (Or So They Say)",
+     "title": "Wall Street aperta 23 ore:i tuoi soldi rendono meno (cosi dicono)",
      "dur": 688,
-     "date": null
+     "date": "2026-12-07T10:59:58+00:00"
     },
     {
      "id": "6Dza4FZDv0A",
-     "title": "RENT OR MORTGAGE 4K V1 voice sounds",
+     "title": "Affitto o mutuo: chi affitta e investe ha 190.000 € in meno dopo 20 anni",
      "dur": 841,
-     "date": null
+     "date": "2026-12-02T11:00:33+00:00"
     }
    ]
   },
@@ -1654,39 +1654,39 @@
    "videos": [
     {
      "id": "-QihusaT8fY",
-     "title": "👑 Learn to Trade like a PRO: The new professional BullWeb DEMO",
+     "title": "👑 Impara a fare Trading come un PRO: la nuova DEMO professionale di BullWeb",
      "dur": 308,
-     "date": null
+     "date": "2026-12-26T09:10:24+00:00"
     },
     {
      "id": "4byuzcVdCmE",
-     "title": "🚨Bitcoin reversal? Is China attacking US banks? Real estate market KO! ⚠️🐻",
+     "title": "🚨Inversione di Bitcoin? Cina sta attaccando le Bnache USA? Mercato immobiliare ko! ⚠️🐻",
      "dur": 1639,
-     "date": null
+     "date": "2026-12-20T11:28:10+00:00"
     },
     {
      "id": "8qCBLQASVmg",
-     "title": "Did AI Kill Bitcoin? What Happened? We Are EUROPEAN CHAMPIONS👑👑👑👑👑",
+     "title": "L'Ai ha Ucciso Bitcoin? Cos'è successo? Siamo CAMPIONI D'EUROPA👑👑👑👑👑",
      "dur": 1959,
-     "date": null
+     "date": "2026-12-07T08:49:55+00:00"
     },
     {
      "id": "DLhGtqbtHLQ",
-     "title": "⚠️ Bitcoin bounce! Watch out for $63,000! 🚨 Final day of the EUSOT Trading COMPETITION 👑👑👑👑💵",
+     "title": "⚠️ Rimbalzo Bitcoin ! Attenzione a $63000! 🚨 Ultimo giorno della GARA Trading EUSOT 👑👑👑👑💵",
      "dur": 1009,
-     "date": null
+     "date": "2026-12-01T10:00:24+00:00"
     },
     {
      "id": "lDtqjvqLhF0",
-     "title": "⚠️New Bitcoin Lows, What Now? Everything on the Nvidia Crash!🚨🐻☠️",
+     "title": "⚠️Nuovi Minimi per Bitcoin e adesso? Tutto sul crollo di Nvidia!🚨🐻☠️",
      "dur": 1278,
-     "date": null
+     "date": "2026-11-22T15:26:24+00:00"
     },
     {
      "id": "-dK3WkMcu3c",
-     "title": "BITCOIN crashing because of Anthropic?? IPO tomorrow ⚠️💵👑",
+     "title": "BITCOIN crolla per colpa di Anthropic?? IPO domani ⚠️💵👑",
      "dur": 789,
-     "date": null
+     "date": "2026-11-18T16:44:56+00:00"
     }
    ]
   },
@@ -1695,40 +1695,40 @@
    "id": "UCPjNBjflYl0-HQtUvOx0Ibw",
    "videos": [
     {
+     "id": "Y3W1Es5xiMo",
+     "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+     "dur": 1374,
+     "date": "2026-12-27T15:00:05+00:00"
+    },
+    {
      "id": "UWYktifEeEc",
      "title": "Master AI Agents in 2027 (Claude, Codex, Gemini)",
      "dur": 3198,
-     "date": null
+     "date": "2026-12-23T21:00:07+00:00"
     },
     {
      "id": "JUw0z5xuh14",
      "title": "GitHub: The Free App Store for Your AI Agents",
      "dur": 2160,
-     "date": null
+     "date": "2026-12-21T21:21:04+00:00"
     },
     {
      "id": "d-M1mV0rUmc",
      "title": "Grok Bot is scary good at marketing",
      "dur": 2643,
-     "date": null
+     "date": "2026-12-18T22:35:32+00:00"
     },
     {
      "id": "14dHmsTnBpk",
      "title": "Self-Running AI Businesses Are Here with Grok Bot",
      "dur": 1978,
-     "date": null
+     "date": "2026-12-16T22:00:11+00:00"
     },
     {
      "id": "7H-_TUMqiQA",
      "title": "ChatGPT Skydive is Crazy",
      "dur": 1080,
-     "date": null
-    },
-    {
-     "id": "-TKvXpmISKE",
-     "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
-     "dur": 4216,
-     "date": null
+     "date": "2026-12-16T01:00:13+00:00"
     }
    ]
   },
@@ -1780,39 +1780,39 @@
    "videos": [
     {
      "id": "dgFXhmj5RYQ",
-     "title": "24 ChatGPT Superpowers That 99% of People DON'T Know About (Almost All Free)",
+     "title": "24 Superpoteri di ChatGPT che il 99% NON Conosce (Quasi Tutti Gratis)",
      "dur": 1309,
-     "date": null
+     "date": "2026-12-23T16:30:07+00:00"
     },
     {
      "id": "3NICo_VCAQg",
-     "title": "Nano Banana 3 Is Here and It's FREE (I Put It to the Test)",
+     "title": "Nano Banana 3 È Arrivato ed È GRATIS (L'ho Messo alla Prova)",
      "dur": 1097,
-     "date": null
+     "date": "2026-12-21T16:30:13+00:00"
     },
     {
      "id": "auYCQcc2Dmo",
-     "title": "10 Things ChatGPT SkyDive Does For You (Number 6 is CRAZY)",
+     "title": "10 Cose che ChatGPT Skydive Fa al Posto Tuo (la Sesta È FOLLE)",
      "dur": 1220,
-     "date": null
+     "date": "2026-12-20T16:30:01+00:00"
     },
     {
      "id": "2JiSMNYPESc",
-     "title": "Why EVERYONE Is Downloading Meta Muse (and It's Free)",
+     "title": "Perché TUTTI Stanno Scaricando Meta Muse (ed È Gratis)?",
      "dur": 1367,
-     "date": null
+     "date": "2026-12-17T16:30:17+00:00"
     },
     {
      "id": "pwy8xzJp5WA",
-     "title": "Anthropic REVEALED What It Uses Instead of AI Agents (Complete Guide)",
+     "title": "Anthropic Ha RIVELATO Cosa Usa al Posto degli Agenti AI (Guida Completa)",
      "dur": 1087,
-     "date": null
+     "date": "2026-12-13T16:30:06+00:00"
     },
     {
      "id": "xsjStTMa3zk",
-     "title": "ChatGPT Dots: 6 Levels to Master It in 15 Minutes",
+     "title": "ChatGPT Dots: 6 Livelli per Padroneggiarlo in 15 Minuti",
      "dur": 908,
-     "date": null
+     "date": "2026-12-10T16:30:18+00:00"
     }
    ]
   },
@@ -1822,39 +1822,39 @@
    "videos": [
     {
      "id": "Ov0HdWpQ2Pg",
-     "title": "Something Strange Is Happening to Those Working With AI",
+     "title": "Sta Succedendo Qualcosa di Strano a Chi Lavora con l'AI",
      "dur": 514,
-     "date": null
+     "date": "2026-12-26T15:45:36+00:00"
     },
     {
      "id": "fnvom6983Ck",
-     "title": "Claude Just Launched VOICE (Goodbye Keyboard)",
+     "title": "Anthropic Ha Appena Lanciato Claude VOCE 2.0 (GRANDE AGGIORNAMENTO)",
      "dur": 792,
-     "date": null
+     "date": "2026-12-22T16:46:24+00:00"
     },
     {
      "id": "Hs9pXtXYvVs",
-     "title": "Claude Just Launched Apps (HUGE Update)",
+     "title": "Claude ha appena lanciato le App (Aggiornamento ENORME)",
      "dur": 717,
-     "date": null
+     "date": "2026-12-04T15:45:15+00:00"
     },
     {
      "id": "UMVjTVtkl9s",
-     "title": "OpenAI Just Launched GPT-6.2 Astra. Is Claude Still the Best?",
+     "title": "OpenAI Ha Appena Lanciato GPT-6.2 Astra. Claude È Ancora il Migliore?",
      "dur": 1311,
-     "date": null
+     "date": "2026-11-26T15:45:26+00:00"
     },
     {
      "id": "PwbKJ5GNfAI",
-     "title": "I Gave Claude Its Own Computer (Now It Works 24/7)",
+     "title": "Crea il Tuo Primo Dipendente AI che lavora 24/7 (in 11 minuti)",
      "dur": 674,
-     "date": null
+     "date": "2026-11-23T16:00:31+00:00"
     },
     {
      "id": "mXERmcZRpIo",
-     "title": "Claude Just Launched Its Own OFFICE (Learn 99% in 16 Minutes)",
+     "title": "Claude Ha Appena Lanciato 3 Novità Che Cambiano TUTTO",
      "dur": 989,
-     "date": null
+     "date": "2026-11-20T15:35:47+00:00"
     }
    ]
   },
@@ -1864,39 +1864,39 @@
    "videos": [
     {
      "id": "X6UbQOrxdpI",
-     "title": "ETFs: Are they safe? These 5 mistakes will cost you - Lesson 12",
+     "title": "ETF: sono sicuri, ma questi 5 errori ti costano - Lez 12",
      "dur": 1336,
-     "date": null
+     "date": "2026-12-21T12:32:20+00:00"
     },
     {
      "id": "hB_lsr4P95k",
-     "title": "The Risk is in the Debt, Not the Prices: The Case of Oracle and Nvidia",
+     "title": "Il Rischio è nel Debito non nei Prezzi: il caso Oracle e Nvidia",
      "dur": 2359,
-     "date": null
+     "date": "2026-12-18T14:24:10+00:00"
     },
     {
      "id": "pTYsbmDMtgk",
-     "title": "The Risk is in the Debt, Not in the Prices: The Oracle and Nvidia Case",
+     "title": "Il Rischio è nel Debito non nei Prezzi: il caso Oracle e Nvidia",
      "dur": 2535,
-     "date": null
+     "date": "2026-12-16T14:44:05+00:00"
     },
     {
      "id": "VTWGcQPmqsE",
-     "title": "The best options strategy to start with: Iron Condor (and adjustments)",
+     "title": "La Strategia in opzioni con cui iniziare: Iron Condor (e aggiustamenti)",
      "dur": 2873,
-     "date": null
+     "date": "2026-12-14T14:13:59+00:00"
     },
     {
      "id": "qUP5yb3DnQk",
-     "title": "Is Bitcoin at Risk from AI? Can it Really Cause a COLLAPSE (with @lopsvito)",
+     "title": "Il Rischio di Bitcoin è l'AI: può davvero farlo FALLIRE (con @lopsvito)",
      "dur": 3346,
-     "date": null
+     "date": "2026-12-11T14:30:48+00:00"
     },
     {
      "id": "m-iWAMyBB3c",
-     "title": "Market Crash: How I Protected My Portfolio (Avoiding These MISTAKES)",
+     "title": "Il Mercato Crolla: come ho Protetto il portafoglio (evitando questo ERRORI)",
      "dur": 3470,
-     "date": null
+     "date": "2026-12-09T14:51:17+00:00"
     }
    ]
   },
@@ -1990,39 +1990,39 @@
    "videos": [
     {
      "id": "GT20x-Cit2Y",
-     "title": "We DEBUNK the 5 AI Doubts We Hear in EVERY Company (with Antonio Guadagno)",
+     "title": "Ti SMONTIAMO i 5 Dubbi sull'AI che Sentiamo in OGNI Azienda (con Antonio Guadagno)",
      "dur": 2432,
-     "date": null
+     "date": "2026-12-21T12:32:06+00:00"
     },
     {
      "id": "FssfBcGEZnk",
-     "title": "Google 2.0 is INSANE... Here Are ALL the New Features You MUST Use",
+     "title": "Google 2.0 È FOLLE... Ecco TUTTE le Novità Che DEVI Usare",
      "dur": 829,
-     "date": null
+     "date": "2026-12-16T12:47:40+00:00"
     },
     {
      "id": "-TJyk3Ex9RM",
-     "title": "EVERYTHING You NEED to Know About GPT 6.3 Astra in 21 Minutes",
+     "title": "TUTTO Quello Che DEVI Sapere su GPT 6.3 Astra in 21 Minuti",
      "dur": 1300,
-     "date": null
+     "date": "2026-12-13T13:00:35+00:00"
     },
     {
      "id": "yAiJzrwFflM",
-     "title": "Give Me 14 Minutes and I'll Change Your Mind About FRONTIER Models",
+     "title": "Dammi 14 Minuti e Ti Farò Cambiare Idea Sui Modelli di FRONTIERA",
      "dur": 860,
-     "date": null
+     "date": "2026-12-12T11:23:23+00:00"
     },
     {
      "id": "rLfgJmZFCQU",
-     "title": "Learn to Use Claude Like the Top 1% in 13 Minutes (Step by Step)",
+     "title": "Impara a Usare Claude Come il TOP 1% in 13 Minuti (Step by Step)",
      "dur": 800,
-     "date": null
+     "date": "2026-12-10T13:36:42+00:00"
     },
     {
      "id": "rXwCdn6NWUI",
-     "title": "The TRUTH About the Company Brain That NO ONE Tells You",
+     "title": "La VERITÀ Sul Company Brain Che NESSUNO Ti Dice",
      "dur": 1519,
-     "date": null
+     "date": "2026-12-07T11:18:45+00:00"
     }
    ]
   },
@@ -2116,39 +2116,39 @@
    "videos": [
     {
      "id": "NbttSfx_5rM",
-     "title": "v4g edit 12/11/2026",
+     "title": "Giulia Innocenzi: Cosa c'è dietro al tuo piatto?",
      "dur": 1553,
-     "date": null
+     "date": "2026-12-13T19:30:07+00:00"
     },
     {
      "id": "UFMNrdZ7i28",
-     "title": "Dario Fabbri: The Deluge After the End of the USA",
+     "title": "Dario Fabbri: Il diluvio dopo la fine degli USA",
      "dur": 5442,
-     "date": null
+     "date": "2026-11-29T20:39:43+00:00"
     },
     {
      "id": "04ox8vJ5pyM",
-     "title": "Dario Fabbri: The New World Order in 6 Maps",
+     "title": "Dario Fabbri: il Nuovo Ordine mondiale in 6 Mappe",
      "dur": 4961,
-     "date": null
+     "date": "2026-10-25T18:30:07+00:00"
     },
     {
      "id": "VIUDsHuX07A",
-     "title": "Gratteri: The future of drug trafficking is already here",
+     "title": "Gratteri: Il futuro del narcotraffico è già qui",
      "dur": 3327,
-     "date": null
+     "date": "2026-10-04T18:30:11+00:00"
     },
     {
      "id": "uBQwSdRi95w",
-     "title": "Astrophysicist Explains the Fate of the Universe",
+     "title": "Astrofisico Spiega Il Destino dell'Universo",
      "dur": 5634,
-     "date": null
+     "date": "2026-09-06T18:30:06+00:00"
     },
     {
      "id": "ZrZgAfXp6Tk",
-     "title": "Dario Fabbri: Without this, you can't understand nations",
+     "title": "Dario Fabbri: Senza questo non capisci le Nazioni",
      "dur": 5321,
-     "date": null
+     "date": "2026-08-09T18:00:06+00:00"
     }
    ]
   },
@@ -2160,37 +2160,37 @@
      "id": "7biuovOF5b8",
      "title": "Google Antigravity Just Built Me an AI Agent Team for Work",
      "dur": 1224,
-     "date": null
+     "date": "2026-12-25T13:00:32+00:00"
     },
     {
      "id": "SXv12o3RJsc",
      "title": "I Finally Understand Why Claude Duet Exists (My Full Setup)",
      "dur": 1199,
-     "date": null
+     "date": "2026-12-18T19:35:25+00:00"
     },
     {
      "id": "Dr222Xcx1xM",
      "title": "Gemini Agent Is Your NEW Way to Work (Gemini Tasks)",
      "dur": 1160,
-     "date": null
+     "date": "2026-12-15T13:00:27+00:00"
     },
     {
      "id": "Pbn-i8GBU2E",
      "title": "Give Me 11 Minutes, You'll Finally Understand AI Agents & Skills",
      "dur": 691,
-     "date": null
+     "date": "2026-12-04T13:00:06+00:00"
     },
     {
      "id": "KUD7SuzljCQ",
      "title": "STOP Wasting Money on More AI Marketing Tools. Do THIS Instead",
      "dur": 1244,
-     "date": null
+     "date": "2026-11-27T13:00:27+00:00"
     },
     {
      "id": "71w6Le62wk0",
      "title": "How I'd Use Claude If I Started Today",
      "dur": 1293,
-     "date": null
+     "date": "2026-11-13T22:00:36+00:00"
     }
    ]
   },
